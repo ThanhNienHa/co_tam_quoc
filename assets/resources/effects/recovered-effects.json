@@ -1,0 +1,150 @@
+{
+  "effects": [
+    {
+      "key": "spawn",
+      "sourcePath": "战斗特效/战斗_出生/不导出/战斗_出生",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\effects\\spawn\\BattleSpawn.json",
+        "assets\\resources\\effects\\spawn\\BattleSpawn.atlas",
+        "assets\\resources\\effects\\spawn\\BattleSpawn.png"
+      ]
+    },
+    {
+      "key": "death",
+      "sourcePath": "战斗特效/战斗_死亡/不导出/战斗_死亡",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation",
+        "animation1"
+      ],
+      "files": [
+        "assets\\resources\\effects\\death\\BattleDeath.json",
+        "assets\\resources\\effects\\death\\BattleDeath.atlas",
+        "assets\\resources\\effects\\death\\BattleDeath.png"
+      ]
+    },
+    {
+      "key": "attack",
+      "sourcePath": "战斗特效/普攻/不导出/普攻",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\effects\\attack\\BasicAttack.json",
+        "assets\\resources\\effects\\attack\\BasicAttack.atlas",
+        "assets\\resources\\effects\\attack\\BasicAttack.png"
+      ]
+    },
+    {
+      "key": "heal",
+      "sourcePath": "战斗特效/buff_回复/不导出/buff_回复",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\effects\\heal\\HealBuff.json",
+        "assets\\resources\\effects\\heal\\HealBuff.atlas",
+        "assets\\resources\\effects\\heal\\HealBuff.png"
+      ]
+    },
+    {
+      "key": "shield",
+      "sourcePath": "战斗特效/buff_护盾循环/不导出/buff_护盾循环",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\effects\\shield\\ShieldLoop.json",
+        "assets\\resources\\effects\\shield\\ShieldLoop.atlas",
+        "assets\\resources\\effects\\shield\\ShieldLoop.png"
+      ]
+    },
+    {
+      "key": "station",
+      "sourcePath": "战斗特效/buff_持续回复/不导出/buff_持续回复",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\effects\\station\\HealingStation.json",
+        "assets\\resources\\effects\\station\\HealingStation.atlas",
+        "assets\\resources\\effects\\station\\HealingStation.png"
+      ]
+    },
+    {
+      "key": "stun",
+      "sourcePath": "战斗特效/眩晕/不导出/眩晕",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\effects\\stun\\StunStatus.json",
+        "assets\\resources\\effects\\stun\\StunStatus.atlas",
+        "assets\\resources\\effects\\stun\\StunStatus.png"
+      ]
+    },
+    {
+      "key": "freeze",
+      "sourcePath": "战斗特效/buff_冰冻循环/不导出/buff_冰冻循环",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation",
+        "animation2"
+      ],
+      "files": [
+        "assets\\resources\\effects\\freeze\\FreezeLoop.json",
+        "assets\\resources\\effects\\freeze\\FreezeLoop.atlas",
+        "assets\\resources\\effects\\freeze\\FreezeLoop.png"
+      ]
+    },
+    {
+      "key": "attack-buff",
+      "sourcePath": "战斗特效/buff_攻击循环/不导出/buff_攻击循环",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\effects\\attack-buff\\AttackBuffLoop.json",
+        "assets\\resources\\effects\\attack-buff\\AttackBuffLoop.atlas",
+        "assets\\resources\\effects\\attack-buff\\AttackBuffLoop.png"
+      ]
+    },
+    {
+      "key": "immunity",
+      "sourcePath": "战斗特效/buff_免晕/不导出/buff_免晕",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\effects\\immunity\\ControlImmunity.json",
+        "assets\\resources\\effects\\immunity\\ControlImmunity.atlas",
+        "assets\\resources\\effects\\immunity\\ControlImmunity.png"
+      ]
+    },
+    {
+      "key": "level-up",
+      "sourcePath": "战斗特效/战斗_满级/不导出/战斗_满级",
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation",
+        "animation2"
+      ],
+      "files": [
+        "assets\\resources\\effects\\level-up\\LevelUp.json",
+        "assets\\resources\\effects\\level-up\\LevelUp.atlas",
+        "assets\\resources\\effects\\level-up\\LevelUp.png"
+      ]
+    }
+  ]
+}

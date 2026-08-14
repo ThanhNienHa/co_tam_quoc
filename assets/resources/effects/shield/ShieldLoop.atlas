@@ -1,0 +1,215 @@
+ShieldLoop.png
+size: 1642,494
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+护盾_01
+  rotate: false
+  xy: 2, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_02
+  rotate: false
+  xy: 166, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_03
+  rotate: false
+  xy: 2, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_04
+  rotate: false
+  xy: 166, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_05
+  rotate: false
+  xy: 330, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_06
+  rotate: false
+  xy: 166, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_07
+  rotate: false
+  xy: 330, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_08
+  rotate: false
+  xy: 494, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_09
+  rotate: false
+  xy: 330, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_10
+  rotate: false
+  xy: 494, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_11
+  rotate: false
+  xy: 658, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_12
+  rotate: false
+  xy: 494, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_13
+  rotate: false
+  xy: 658, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_14
+  rotate: false
+  xy: 822, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_15
+  rotate: false
+  xy: 658, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_16
+  rotate: false
+  xy: 822, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_17
+  rotate: false
+  xy: 986, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_18
+  rotate: false
+  xy: 822, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_19
+  rotate: false
+  xy: 986, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_20
+  rotate: false
+  xy: 1150, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_21
+  rotate: false
+  xy: 986, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_22
+  rotate: false
+  xy: 1150, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_23
+  rotate: false
+  xy: 1314, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_24
+  rotate: false
+  xy: 1150, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_25
+  rotate: false
+  xy: 1314, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_26
+  rotate: false
+  xy: 1478, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_27
+  rotate: false
+  xy: 1314, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_28
+  rotate: false
+  xy: 1478, 166
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_29
+  rotate: false
+  xy: 1478, 2
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1
+护盾_30
+  rotate: false
+  xy: 2, 330
+  size: 162, 162
+  orig: 256, 256
+  offset: 47, 47
+  index: -1

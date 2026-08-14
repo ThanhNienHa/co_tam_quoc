@@ -1,0 +1,89 @@
+MageFireball.png
+size: 1158,102
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/光球
+  rotate: false
+  xy: 1092, 36
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+attack/火圈
+  rotate: false
+  xy: 2, 2
+  size: 108, 98
+  orig: 128, 128
+  offset: 14, 21
+  index: -1
+attack/火焰球_01
+  rotate: false
+  xy: 112, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_02
+  rotate: false
+  xy: 210, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_03
+  rotate: false
+  xy: 308, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_04
+  rotate: false
+  xy: 406, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_05
+  rotate: false
+  xy: 504, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_06
+  rotate: false
+  xy: 602, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_07
+  rotate: false
+  xy: 700, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_08
+  rotate: false
+  xy: 798, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_09
+  rotate: false
+  xy: 896, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+attack/火焰球_10
+  rotate: false
+  xy: 994, 4
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1

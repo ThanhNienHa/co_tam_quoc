@@ -1,0 +1,243 @@
+HealingStation.png
+size: 1456,992
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huifu/hf/hf_00046
+  rotate: true
+  xy: 398, 794
+  size: 196, 208
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00047
+  rotate: true
+  xy: 608, 794
+  size: 196, 208
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00048
+  rotate: true
+  xy: 818, 794
+  size: 196, 208
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00049
+  rotate: true
+  xy: 1028, 794
+  size: 196, 208
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00050
+  rotate: true
+  xy: 1238, 794
+  size: 196, 208
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00051
+  rotate: true
+  xy: 2, 597
+  size: 196, 207
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00052
+  rotate: true
+  xy: 211, 596
+  size: 196, 207
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00053
+  rotate: true
+  xy: 420, 596
+  size: 196, 207
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00054
+  rotate: true
+  xy: 629, 596
+  size: 196, 206
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00055
+  rotate: true
+  xy: 837, 596
+  size: 196, 206
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00056
+  rotate: true
+  xy: 1045, 596
+  size: 196, 205
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00057
+  rotate: true
+  xy: 1252, 596
+  size: 196, 202
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00058
+  rotate: false
+  xy: 2, 399
+  size: 196, 196
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00059
+  rotate: false
+  xy: 200, 398
+  size: 196, 196
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00060
+  rotate: false
+  xy: 398, 398
+  size: 196, 196
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00061
+  rotate: false
+  xy: 596, 398
+  size: 196, 196
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00062
+  rotate: false
+  xy: 794, 398
+  size: 196, 196
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00063
+  rotate: false
+  xy: 2, 795
+  size: 196, 195
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00064
+  rotate: false
+  xy: 200, 795
+  size: 196, 195
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00065
+  rotate: false
+  xy: 992, 398
+  size: 196, 196
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00066
+  rotate: false
+  xy: 1190, 398
+  size: 196, 196
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00067
+  rotate: true
+  xy: 2, 200
+  size: 196, 197
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00068
+  rotate: true
+  xy: 201, 200
+  size: 196, 197
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00069
+  rotate: true
+  xy: 400, 200
+  size: 196, 198
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00070
+  rotate: true
+  xy: 600, 200
+  size: 196, 197
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00071
+  rotate: true
+  xy: 799, 200
+  size: 196, 197
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00072
+  rotate: true
+  xy: 998, 200
+  size: 196, 197
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00073
+  rotate: true
+  xy: 1197, 200
+  size: 196, 198
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00074
+  rotate: true
+  xy: 2, 2
+  size: 196, 200
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00075
+  rotate: true
+  xy: 204, 2
+  size: 196, 203
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00076
+  rotate: true
+  xy: 409, 2
+  size: 196, 205
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00077
+  rotate: true
+  xy: 616, 2
+  size: 196, 206
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00078
+  rotate: true
+  xy: 824, 2
+  size: 196, 207
+  orig: 243, 242
+  offset: 22, 13
+  index: -1
+huifu/hf/hf_00079
+  rotate: true
+  xy: 1033, 2
+  size: 196, 207
+  orig: 243, 242
+  offset: 22, 13
+  index: -1

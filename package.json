@@ -1,0 +1,19 @@
+{
+  "name": "song-phe-chien-truong-binh-luan",
+  "uuid": "8b7c250a-71cb-4f77-a79a-a9b56244a348",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "check": "npm run typecheck && npm run test:simulation && npm run test:balance",
+    "test:simulation": "node tools/run-simulation-tests.js",
+    "test:balance": "node tools/run-balance-simulations.js --strict",
+    "audit:skills": "node tools/audit-recovered-skill-assets.js",
+    "typecheck": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/typecheck-cocos.ps1",
+    "authority:local": "node tools/run-authority-server.js",
+    "web:preview": "node tools/serve-web-preview.js",
+    "windows:build": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-windows.ps1"
+  },
+  "creator": {
+    "version": "3.8.8"
+  }
+}

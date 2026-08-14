@@ -1,0 +1,333 @@
+{
+  "overlays": [
+    {
+      "key": "fighter-sword",
+      "sourcePath": "英雄/兰陵王/不导出/兰陵王_剑气",
+      "sourceUuids": {
+        "skeleton": "efdism175P36mspErVbbjc",
+        "atlas": "58Md+8bbFMCI9GDqi0caXD",
+        "image": "332zjK2N1BW6P29nL97I6Q"
+      },
+      "spineVersion": "3.8.99",
+      "width": 608.58,
+      "height": 443.57,
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\fighter-sword\\FighterSword.json",
+        "assets\\resources\\skill-overlays\\fighter-sword\\FighterSword.atlas",
+        "assets\\resources\\skill-overlays\\fighter-sword\\FighterSword.png"
+      ]
+    },
+    {
+      "key": "fighter-sword-sun-ce",
+      "sourcePath": "英雄/孙策/不导出/孙策_剑气",
+      "sourceUuids": {
+        "skeleton": "a43ilELJlH97zyag7J6CXp",
+        "atlas": "ce5g+tBEZMnZjdgwr2WGsK",
+        "image": "43lBgTUElAZ7RM5hqd5mi5"
+      },
+      "spineVersion": "3.8.99",
+      "width": 171.74,
+      "height": 276.03,
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\fighter-sword-sun-ce\\FighterSwordSunCe.json",
+        "assets\\resources\\skill-overlays\\fighter-sword-sun-ce\\FighterSwordSunCe.atlas",
+        "assets\\resources\\skill-overlays\\fighter-sword-sun-ce\\FighterSwordSunCe.png"
+      ]
+    },
+    {
+      "key": "marksman-burst",
+      "sourcePath": "英雄/后羿/不导出/后羿_攻击",
+      "sourceUuids": {
+        "skeleton": "361EyW5vpLv6V+gXsG7pUv",
+        "atlas": "3cIpnnb0tJS5X6zlMakTZo",
+        "image": "2fhbBVjI5BgY8WdO1hhukK"
+      },
+      "spineVersion": "3.8.99",
+      "width": 300,
+      "height": 150,
+      "animations": [
+        "animation1",
+        "animation2",
+        "animation3",
+        "animation4",
+        "animation5",
+        "animation6"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\marksman-burst\\MarksmanBurst.json",
+        "assets\\resources\\skill-overlays\\marksman-burst\\MarksmanBurst.atlas",
+        "assets\\resources\\skill-overlays\\marksman-burst\\MarksmanBurst.png"
+      ]
+    },
+    {
+      "key": "marksman-trail",
+      "sourcePath": "英雄/虞姬_天启审判/不导出/虞姬_天启审判_蓝色拖尾",
+      "sourceUuids": {
+        "skeleton": "7028YF79dAHpaVffzksIap",
+        "atlas": "99P2shLSZBkZp4RxdB+1fv",
+        "image": "f7iYOBdUZL94lq5bvKzhjf"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "Attack"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\marksman-trail\\MarksmanTrail.json",
+        "assets\\resources\\skill-overlays\\marksman-trail\\MarksmanTrail.atlas",
+        "assets\\resources\\skill-overlays\\marksman-trail\\MarksmanTrail.png"
+      ]
+    },
+    {
+      "key": "mage-wave",
+      "sourcePath": "英雄/姜子牙/不导出/姜子牙_波",
+      "sourceUuids": {
+        "skeleton": "56Kx9kuQhL05xI7YLDkZI6",
+        "atlas": "42uevFApxNQ5qTP7ajtTK0",
+        "image": "75s0sxkolOarSUqzkqi6AI"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\mage-wave\\MageWave.json",
+        "assets\\resources\\skill-overlays\\mage-wave\\MageWave.atlas",
+        "assets\\resources\\skill-overlays\\mage-wave\\MageWave.png"
+      ]
+    },
+    {
+      "key": "mage-projectile",
+      "sourcePath": "英雄/妲己/不导出/妲己_子弹",
+      "sourceUuids": {
+        "skeleton": "e2rClFtPlNzbqzbdm0wxIt",
+        "atlas": "25kJ+iXqJD4Joo0q3kntOY",
+        "image": "fdEfkBhLlENYx8AZYwTXYg"
+      },
+      "spineVersion": "3.8.99",
+      "width": 134.5,
+      "height": 136,
+      "animations": [
+        "Attack"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\mage-projectile\\MageProjectile.json",
+        "assets\\resources\\skill-overlays\\mage-projectile\\MageProjectile.atlas",
+        "assets\\resources\\skill-overlays\\mage-projectile\\MageProjectile.png"
+      ]
+    },
+    {
+      "key": "support-shield",
+      "sourcePath": "英雄/大乔/不导出/大乔_护盾",
+      "sourceUuids": {
+        "skeleton": "73aEnyN3ZOTabZA6UtMEyJ",
+        "atlas": "27bDStuOBF56b95A7GNOIp",
+        "image": "a2bUo1r5RIv5dAMT3ujJa0"
+      },
+      "spineVersion": "3.8.99",
+      "width": 970.23,
+      "height": 763.46,
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\support-shield\\SupportShield.json",
+        "assets\\resources\\skill-overlays\\support-shield\\SupportShield.atlas",
+        "assets\\resources\\skill-overlays\\support-shield\\SupportShield.png"
+      ]
+    },
+    {
+      "key": "tank-shield",
+      "sourcePath": "英雄/太乙真人/不导出/太乙真人_免死护盾",
+      "sourceUuids": {
+        "skeleton": "59EIWGT/1AmJeizqIq3YqN",
+        "atlas": "7bs17GbbRN1Zw7hCdOcmeY",
+        "image": "a7CyZaJ2hGNIRB+Xy4rKwL"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "Stand"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\tank-shield\\TankShield.json",
+        "assets\\resources\\skill-overlays\\tank-shield\\TankShield.atlas",
+        "assets\\resources\\skill-overlays\\tank-shield\\TankShield.png"
+      ]
+    },
+    {
+      "key": "tank-ground",
+      "sourcePath": "英雄/太乙真人/不导出/太乙真人_攻击特效_地面",
+      "sourceUuids": {
+        "skeleton": "b2eVhZmv9BbYvmgt0i6ifE",
+        "atlas": "d3kvaK501Dlby0+Zg/hZ4R",
+        "image": "f9OdTmEGtDvJfNa15vrU6D"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "Attack"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\tank-ground\\TankGround.json",
+        "assets\\resources\\skill-overlays\\tank-ground\\TankGround.atlas",
+        "assets\\resources\\skill-overlays\\tank-ground\\TankGround.png"
+      ]
+    },
+    {
+      "key": "mage-fireball",
+      "sourcePath": "英雄/周瑜/不导出/周瑜_火球",
+      "sourceUuids": {
+        "skeleton": "9eWqYPFElFirP8xRD+mqdp",
+        "atlas": "0d2lXwjztI87zXlss9mzkQ",
+        "image": "612OcFDYdBNLk0Ycl2nqSi"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\mage-fireball\\MageFireball.json",
+        "assets\\resources\\skill-overlays\\mage-fireball\\MageFireball.atlas",
+        "assets\\resources\\skill-overlays\\mage-fireball\\MageFireball.png"
+      ]
+    },
+    {
+      "key": "mage-fireball-zhang-liang",
+      "sourcePath": "英雄/张良/不导出/张良_火球",
+      "sourceUuids": {
+        "skeleton": "fctV50oQdESpxLJefItX2F",
+        "atlas": "03oTd4Oh5HBoY236x+IprO",
+        "image": "00Zu7ylqZMI6NH7NH59uC6"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\mage-fireball-zhang-liang\\MageFireballZhangLiang.json",
+        "assets\\resources\\skill-overlays\\mage-fireball-zhang-liang\\MageFireballZhangLiang.atlas",
+        "assets\\resources\\skill-overlays\\mage-fireball-zhang-liang\\MageFireballZhangLiang.png"
+      ]
+    },
+    {
+      "key": "mage-lightning",
+      "sourcePath": "英雄/张角/不导出/张角_雷电",
+      "sourceUuids": {
+        "skeleton": "bdKGowJ+FBNaHdkK3ofyz0",
+        "atlas": "32OB9TgFdAkI5Y07+PKaUM",
+        "image": "e4Afxw2ltNHImj9CGESRTt"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\mage-lightning\\MageLightning.json",
+        "assets\\resources\\skill-overlays\\mage-lightning\\MageLightning.atlas",
+        "assets\\resources\\skill-overlays\\mage-lightning\\MageLightning.png"
+      ]
+    },
+    {
+      "key": "mage-ice-spike",
+      "sourcePath": "英雄/甄洛/不导出/甄洛_冰锥",
+      "sourceUuids": {
+        "skeleton": "a9yd724zpHN5DsshQUfRSZ",
+        "atlas": "4bRzAGxT5HU4boMVqtPRFm",
+        "image": "f0f7L8/5lNnqGWo2xBJZKu"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "animation",
+        "animation2"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\mage-ice-spike\\MageIceSpike.json",
+        "assets\\resources\\skill-overlays\\mage-ice-spike\\MageIceSpike.atlas",
+        "assets\\resources\\skill-overlays\\mage-ice-spike\\MageIceSpike.png"
+      ]
+    },
+    {
+      "key": "mage-ultimate-burst",
+      "sourcePath": "英雄/庞统/不导出/庞统_绝技_爆炸",
+      "sourceUuids": {
+        "skeleton": "fbnZyfrylFlJoA2ibDE3SO",
+        "atlas": "21iTXBV59Dy6ajrxUzjZtL",
+        "image": "f5t/1sfmNPb60q7TwbEXNu"
+      },
+      "spineVersion": "3.8.99",
+      "width": 95.11,
+      "height": 95.11,
+      "animations": [
+        "Die2"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\mage-ultimate-burst\\MageUltimateBurst.json",
+        "assets\\resources\\skill-overlays\\mage-ultimate-burst\\MageUltimateBurst.atlas",
+        "assets\\resources\\skill-overlays\\mage-ultimate-burst\\MageUltimateBurst.png"
+      ]
+    },
+    {
+      "key": "mage-ultimate-ground",
+      "sourcePath": "英雄/庞统/不导出/庞统_绝技_爆炸下层",
+      "sourceUuids": {
+        "skeleton": "c1fWUoK+xHOa6TvWLJU8Tf",
+        "atlas": "22R3T1pU5CkIEqTaMlUiLF",
+        "image": "c5H7Rv6IxD4ZYvTxIwUdy/"
+      },
+      "spineVersion": "3.8.99",
+      "animations": [
+        "Die2"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\mage-ultimate-ground\\MageUltimateGround.json",
+        "assets\\resources\\skill-overlays\\mage-ultimate-ground\\MageUltimateGround.atlas",
+        "assets\\resources\\skill-overlays\\mage-ultimate-ground\\MageUltimateGround.png"
+      ]
+    },
+    {
+      "key": "support-bubble",
+      "sourcePath": "英雄/庄周/不导出/庄周_护盾",
+      "sourceUuids": {
+        "skeleton": "15xUS055hBBKKYeigeTZL9",
+        "atlas": "17SjXLwFdPM4BHmY+PW+Rw",
+        "image": "1415RPXm1MrKX+ZziXRyNm"
+      },
+      "spineVersion": "3.8.99",
+      "width": 180,
+      "height": 180,
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\support-bubble\\SupportBubble.json",
+        "assets\\resources\\skill-overlays\\support-bubble\\SupportBubble.atlas",
+        "assets\\resources\\skill-overlays\\support-bubble\\SupportBubble.png"
+      ]
+    },
+    {
+      "key": "tank-barrier",
+      "sourcePath": "英雄/曹操/不导出/曹操_技能1护盾",
+      "sourceUuids": {
+        "skeleton": "209XK5z4ZHmJvqG1aJRT+5",
+        "atlas": "40B7ifJtJJIbHbfasXfBLv",
+        "image": "efShMccQpBhKYAoDIhow6z"
+      },
+      "spineVersion": "3.8.99",
+      "width": 1004,
+      "height": 816,
+      "animations": [
+        "Skill1",
+        "Skill1_1"
+      ],
+      "files": [
+        "assets\\resources\\skill-overlays\\tank-barrier\\TankBarrier.json",
+        "assets\\resources\\skill-overlays\\tank-barrier\\TankBarrier.atlas",
+        "assets\\resources\\skill-overlays\\tank-barrier\\TankBarrier.png"
+      ]
+    }
+  ]
+}

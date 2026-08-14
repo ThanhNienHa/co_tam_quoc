@@ -1,0 +1,601 @@
+{
+  "generatedAt": "2026-08-07T12:28:34.836Z",
+  "actors": [
+    {
+      "key": "liu-bei",
+      "displayName": "Lưu Bị",
+      "fileName": "LiuBei",
+      "sourcePath": "英雄/刘备/不导出/刘备",
+      "sourceUuids": {
+        "skeleton": "9d8bWDOYZJ64++ns2jnzUT",
+        "atlas": "4dP7OELlZOE6XFF0zMy9JU",
+        "image": "f4RgfVLPdBf4AJwFxJvBto"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 600.79,
+        "height": 442,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Dance",
+          "Die",
+          "Run",
+          "Stand",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\liu-bei\\LiuBei.json",
+        "atlas": "assets\\resources\\spine\\liu-bei\\LiuBei.atlas",
+        "png": "assets\\resources\\spine\\liu-bei\\LiuBei.png"
+      }
+    },
+    {
+      "key": "guan-yu",
+      "displayName": "Quan Vũ",
+      "fileName": "GuanYu",
+      "sourcePath": "英雄/关羽/不导出/关羽",
+      "sourceUuids": {
+        "skeleton": "f0kaOI9N5IlqIp1RiGumoi",
+        "atlas": "94t+ODow9EUaLz33auyLoe",
+        "image": "d9HuAHdcRFM5JAUcVlTd8Q"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 640.99,
+        "height": 455.85,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Attack2_H",
+          "Attack2_SX",
+          "Attack2_X",
+          "Attack2_XX",
+          "Attack_X",
+          "Die",
+          "Run",
+          "Stand",
+          "Win",
+          "Win2"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\guan-yu\\GuanYu.json",
+        "atlas": "assets\\resources\\spine\\guan-yu\\GuanYu.atlas",
+        "png": "assets\\resources\\spine\\guan-yu\\GuanYu.png"
+      }
+    },
+    {
+      "key": "zhang-fei",
+      "displayName": "Trương Phi",
+      "fileName": "ZhangFei",
+      "sourcePath": "英雄/张飞/不导出/张飞",
+      "sourceUuids": {
+        "skeleton": "f53/6Qv5FOCY3xLEhOlzAx",
+        "atlas": "a1pYRr5/tM+YjQSl0qgA2b",
+        "image": "8f9fHie7FGDao1Tfk1+7YK"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 573,
+        "height": 521,
+        "animations": [
+          "Attack",
+          "Attack_X",
+          "Dance",
+          "Die",
+          "Run",
+          "Stand",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\zhang-fei\\ZhangFei.json",
+        "atlas": "assets\\resources\\spine\\zhang-fei\\ZhangFei.atlas",
+        "png": "assets\\resources\\spine\\zhang-fei\\ZhangFei.png"
+      }
+    },
+    {
+      "key": "cao-cao",
+      "displayName": "Tào Tháo",
+      "fileName": "CaoCao",
+      "sourcePath": "英雄/曹操/不导出/曹操",
+      "sourceUuids": {
+        "skeleton": "92FNCUgzVLvYGjUta8N5wg",
+        "atlas": "e2fsOXMxVLgIkNA+CG5FBe",
+        "image": "007LKyakZH4JbyCGjOm4ni"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 708.03,
+        "height": 502,
+        "animations": [
+          "Attack",
+          "Attack_shang",
+          "BombAttack",
+          "Die",
+          "MineAttack",
+          "MineRun",
+          "MineStand",
+          "Pose",
+          "Run",
+          "Skill",
+          "Skill1",
+          "Skill2",
+          "Stand",
+          "WindAttack"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\cao-cao\\CaoCao.json",
+        "atlas": "assets\\resources\\spine\\cao-cao\\CaoCao.atlas",
+        "png": "assets\\resources\\spine\\cao-cao\\CaoCao.png"
+      }
+    },
+    {
+      "key": "lu-bu",
+      "displayName": "Lữ Bố",
+      "fileName": "LuBu",
+      "sourcePath": "英雄/吕布/不导出/吕布",
+      "sourceUuids": {
+        "skeleton": "f9ukXnRlBCcp2uRfDKb74m",
+        "atlas": "a1OP+UYaNMxrFv9ALxntAh",
+        "image": "50J/tCzbBGFKdoHORj5GNq"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 985.03,
+        "height": 791.39,
+        "animations": [
+          "Attack",
+          "Attack_X",
+          "Dance",
+          "Die",
+          "Run",
+          "Stand",
+          "Weapon1",
+          "Weapon1_H",
+          "Weapon1_SX",
+          "Weapon1_X",
+          "Weapon1_XX",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\lu-bu\\LuBu.json",
+        "atlas": "assets\\resources\\spine\\lu-bu\\LuBu.atlas",
+        "png": "assets\\resources\\spine\\lu-bu\\LuBu.png"
+      }
+    },
+    {
+      "key": "sun-shang-xiang",
+      "displayName": "Tôn Thượng Hương",
+      "fileName": "SunShangXiang",
+      "sourcePath": "英雄/孙尚香/不导出/孙尚香",
+      "sourceUuids": {
+        "skeleton": "caKSr6AjRKFok6tYCpzNhu",
+        "atlas": "f2Y4sPQEhDUa+EdKBJlZ5j",
+        "image": "f9tEzb6UZMJpAg7q23VD1L"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 296,
+        "height": 358.1,
+        "animations": [
+          "Attack",
+          "Dance",
+          "Die",
+          "Run",
+          "Stand",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\sun-shang-xiang\\SunShangXiang.json",
+        "atlas": "assets\\resources\\spine\\sun-shang-xiang\\SunShangXiang.atlas",
+        "png": "assets\\resources\\spine\\sun-shang-xiang\\SunShangXiang.png"
+      }
+    },
+    {
+      "key": "zhao-yun",
+      "displayName": "Triệu Vân",
+      "fileName": "ZhaoYun",
+      "sourcePath": "英雄/赵云/不导出/赵云",
+      "sourceUuids": {
+        "skeleton": "70mjnfbyVL3rwrQkoNB6xR",
+        "atlas": "b5wjami4xM6JbyD5pgrBR0",
+        "image": "af6Be/qvBLHoTKO8fleEmf"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 964.59,
+        "height": 591,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Attack2_H",
+          "Attack2_SX",
+          "Attack2_X",
+          "Attack2_XX",
+          "Attack_X",
+          "Dance",
+          "Die",
+          "Jump",
+          "Run",
+          "Stand",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\zhao-yun\\ZhaoYun.json",
+        "atlas": "assets\\resources\\spine\\zhao-yun\\ZhaoYun.atlas",
+        "png": "assets\\resources\\spine\\zhao-yun\\ZhaoYun.png"
+      }
+    },
+    {
+      "key": "zhuge-liang",
+      "displayName": "Gia Cát Lượng",
+      "fileName": "ZhugeLiang",
+      "sourcePath": "英雄/诸葛亮/不导出/诸葛亮",
+      "sourceUuids": {
+        "skeleton": "055ZfLquNL/4fZ8VJi5BQH",
+        "atlas": "80t1K4sR5MvLXLjdZMhbki",
+        "image": "e5TGFyDS9MspmfwvMb6oHn"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 377.99,
+        "height": 482.58,
+        "animations": [
+          "Attack",
+          "Attack_1",
+          "Dance",
+          "Die",
+          "Run",
+          "Stand",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\zhuge-liang\\ZhugeLiang.json",
+        "atlas": "assets\\resources\\spine\\zhuge-liang\\ZhugeLiang.atlas",
+        "png": "assets\\resources\\spine\\zhuge-liang\\ZhugeLiang.png"
+      }
+    },
+    {
+      "key": "hua-tuo",
+      "displayName": "Hoa Đà",
+      "fileName": "HuaTuo",
+      "sourcePath": "英雄/华佗/不导出/华佗",
+      "sourceUuids": {
+        "skeleton": "9fCKhBpVFI1rHkAN0qygr8",
+        "atlas": "1aBAzHiJdGSJlK651rYgJ1",
+        "image": "53Ii6AVhhPooGQYLxzoXy1"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 612.47,
+        "height": 362.97,
+        "animations": [
+          "Attack",
+          "BombAttack",
+          "Die",
+          "MineAttack",
+          "MineRun",
+          "MineStand",
+          "Pose",
+          "Run",
+          "Skill1",
+          "Skill2",
+          "Skill3",
+          "Stand",
+          "WindAttack"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\hua-tuo\\HuaTuo.json",
+        "atlas": "assets\\resources\\spine\\hua-tuo\\HuaTuo.atlas",
+        "png": "assets\\resources\\spine\\hua-tuo\\HuaTuo.png"
+      }
+    },
+    {
+      "key": "diao-chan",
+      "displayName": "Điêu Thuyền",
+      "fileName": "DiaoChan",
+      "sourcePath": "英雄/貂蝉/不导出/貂蝉",
+      "sourceUuids": {
+        "skeleton": "6f+pQbx9FPoKVpz19dbkGp",
+        "atlas": "f2d1nR8ihB7Je1+HKYAlAS",
+        "image": "7byQ1c21ZHLrn/1lH54Y/v"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 390.57,
+        "height": 421.62,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Dance",
+          "Die",
+          "Run",
+          "Stand",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\diao-chan\\DiaoChan.json",
+        "atlas": "assets\\resources\\spine\\diao-chan\\DiaoChan.atlas",
+        "png": "assets\\resources\\spine\\diao-chan\\DiaoChan.png"
+      }
+    },
+    {
+      "key": "sun-ce",
+      "displayName": "Tôn Sách",
+      "fileName": "SunCe",
+      "sourcePath": "英雄/孙策/不导出/孙策",
+      "sourceUuids": {
+        "skeleton": "7ajAKlPTxEJKEW16Gd9lL5",
+        "atlas": "91GB7vkbFL45lVnx2evG0/",
+        "image": "e0w5/T7yZBtLTpaCBfPfGv"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 599.03,
+        "height": 489.01,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Dance",
+          "Die",
+          "Run",
+          "Stand",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\sun-ce\\SunCe.json",
+        "atlas": "assets\\resources\\spine\\sun-ce\\SunCe.atlas",
+        "png": "assets\\resources\\spine\\sun-ce\\SunCe.png"
+      }
+    },
+    {
+      "key": "zhou-yu",
+      "displayName": "Chu Du",
+      "fileName": "ZhouYu",
+      "sourcePath": "英雄/周瑜/不导出/周瑜",
+      "sourceUuids": {
+        "skeleton": "34+fdYq+FOeL81KU7wT7Cv",
+        "atlas": "e1x+dotJxBOYX9RFLn6Q8T",
+        "image": "6bAO7Bq6BFTp578h8oBLMi"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 645.92,
+        "height": 485.01,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Attack3",
+          "Dance",
+          "Die",
+          "Run",
+          "Stand",
+          "Win"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\zhou-yu\\ZhouYu.json",
+        "atlas": "assets\\resources\\spine\\zhou-yu\\ZhouYu.atlas",
+        "png": "assets\\resources\\spine\\zhou-yu\\ZhouYu.png"
+      }
+    },
+    {
+      "key": "neutral-boss",
+      "displayName": "Long Vương Trung Lập",
+      "fileName": "AoGuang",
+      "sourcePath": "BOSS/敖光/不导出/敖光",
+      "sourceUuids": {
+        "skeleton": "03OyTv9QxEuq7bQd6TOg78",
+        "atlas": "4eLkxleEZDTbpRN/wBJVKg",
+        "image": "0drN78/vpI27KGjHyOxcv3"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 531.44,
+        "height": 379,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Attack_X",
+          "Birth",
+          "Die",
+          "Skill2",
+          "Skill3",
+          "Skill6",
+          "Skill8",
+          "Skill10",
+          "Skill11",
+          "Skill13",
+          "Skill14",
+          "Skill15",
+          "Skill17",
+          "Skill18",
+          "Skill20",
+          "Skill21",
+          "Skill22",
+          "Skill23",
+          "Skill24",
+          "Stand"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\neutral-boss\\AoGuang.json",
+        "atlas": "assets\\resources\\spine\\neutral-boss\\AoGuang.atlas",
+        "png": "assets\\resources\\spine\\neutral-boss\\AoGuang.png"
+      }
+    },
+    {
+      "key": "giant-beast",
+      "displayName": "Niên Thú Khổng Lồ",
+      "fileName": "NianShou",
+      "sourcePath": "BOSS/年兽/不导出/年兽",
+      "sourceUuids": {
+        "skeleton": "eeaZiiuTxMu5sh9GUO3DKj",
+        "atlas": "19tvhDoJhEO7A6PFCt93s5",
+        "image": "8dZJsDMKVDNZFzdbG+vnS+"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 517.86,
+        "height": 443.83,
+        "animations": [
+          "Attack",
+          "Attack_X",
+          "Birth",
+          "Die",
+          "Run",
+          "Skill2",
+          "Skill3",
+          "Skill4",
+          "Skill5",
+          "Skill6",
+          "Skill7",
+          "Stand"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\giant-beast\\NianShou.json",
+        "atlas": "assets\\resources\\spine\\giant-beast\\NianShou.atlas",
+        "png": "assets\\resources\\spine\\giant-beast\\NianShou.png"
+      }
+    },
+    {
+      "key": "ao-shun",
+      "displayName": "Long Băng Ao Thuận",
+      "fileName": "AoShun",
+      "sourcePath": "BOSS/敖顺/不导出/敖顺",
+      "sourceUuids": {
+        "skeleton": "2baUFNjc1KN52DK2bljGK9",
+        "atlas": "61AKV2JVROe6/871OnKD1U",
+        "image": "e1+DrAjUpAQoMvDrAVVEHC"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 511,
+        "height": 443.96,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Attack_X",
+          "Birth",
+          "Die",
+          "Skill3",
+          "Skill4",
+          "Skill6",
+          "Skill7",
+          "Skill9",
+          "Skill9_2",
+          "Skill10",
+          "Skill12",
+          "Skill13",
+          "Skill15",
+          "Skill16_1",
+          "Skill16_2",
+          "Skill17",
+          "Skill19",
+          "Skill20",
+          "Skill21",
+          "Stand"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\ao-shun\\AoShun.json",
+        "atlas": "assets\\resources\\spine\\ao-shun\\AoShun.atlas",
+        "png": "assets\\resources\\spine\\ao-shun\\AoShun.png"
+      }
+    },
+    {
+      "key": "ghostfire-qilin",
+      "displayName": "Kỳ Lân U Hỏa",
+      "fileName": "GhostfireQilin",
+      "sourcePath": "BOSS/幽火麒麟/不导出/幽火麒麟",
+      "sourceUuids": {
+        "skeleton": "dbZJXCE51FRK9cFJQ1+TgM",
+        "atlas": "5bZSDwHs5JjLHGzB//CVr8",
+        "image": "7dpMbvmatGZbuIjSaXiR2H"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 562.97,
+        "height": 446,
+        "animations": [
+          "Die",
+          "Run",
+          "Skill1",
+          "Skill1_X",
+          "Skill2",
+          "Skill3",
+          "Skill4",
+          "Skill5",
+          "Skill6",
+          "Stand"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\ghostfire-qilin\\GhostfireQilin.json",
+        "atlas": "assets\\resources\\spine\\ghostfire-qilin\\GhostfireQilin.atlas",
+        "png": "assets\\resources\\spine\\ghostfire-qilin\\GhostfireQilin.png"
+      }
+    },
+    {
+      "key": "ao-qin",
+      "displayName": "Hỏa Long Ao Khâm",
+      "fileName": "AoQin",
+      "sourcePath": "BOSS/敖钦/不导出/敖钦",
+      "sourceUuids": {
+        "skeleton": "28ULSxF+VEr4S06lrscrPn",
+        "atlas": "16t4VdX1JHPKb1CiCmbbYv",
+        "image": "c62GkseXtHn6wT/Nym720/"
+      },
+      "skeleton": {
+        "spineVersion": "3.8.99",
+        "width": 787.71,
+        "height": 786.4,
+        "animations": [
+          "Attack",
+          "Attack2",
+          "Attack2_X",
+          "Attack_X",
+          "Birth",
+          "Die",
+          "Skill2",
+          "Skill3",
+          "Skill5",
+          "Skill6",
+          "Skill7",
+          "Skill8",
+          "Skill9",
+          "Skill11",
+          "Skill12",
+          "Skill13",
+          "Skill14",
+          "Skill16",
+          "Skill17",
+          "Skill32",
+          "Skill34",
+          "Skill35",
+          "Skill36",
+          "Skill37",
+          "Skill37_2",
+          "Stand"
+        ]
+      },
+      "files": {
+        "json": "assets\\resources\\spine\\ao-qin\\AoQin.json",
+        "atlas": "assets\\resources\\spine\\ao-qin\\AoQin.atlas",
+        "png": "assets\\resources\\spine\\ao-qin\\AoQin.png"
+      }
+    }
+  ]
+}

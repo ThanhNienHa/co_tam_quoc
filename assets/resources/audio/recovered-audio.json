@@ -1,0 +1,36 @@
+{
+  "clips": [
+    {
+      "key": "battle-bgm",
+      "uuid": "315f7733-8612-4b5c-9e71-e75149982772",
+      "fileName": "battle-bgm.mp3",
+      "sourcePath": "BGM/PVE battle stereo",
+      "file": "assets\\resources\\audio\\battle-bgm.mp3",
+      "bytes": 479967
+    },
+    {
+      "key": "ability-impact",
+      "uuid": "36fb8a02-3974-4776-8735-412b5136db33",
+      "fileName": "ability-impact.mp3",
+      "sourcePath": "Battle/Interaction/Bomb explosion",
+      "file": "assets\\resources\\audio\\ability-impact.mp3",
+      "bytes": 14165
+    },
+    {
+      "key": "unit-move",
+      "uuid": "4394abf6-cfa9-4dc5-8696-b96e05d31e88",
+      "fileName": "unit-move.mp3",
+      "sourcePath": "Battle/Interaction/Move hero",
+      "file": "assets\\resources\\audio\\unit-move.mp3",
+      "bytes": 11691
+    },
+    {
+      "key": "donate-reward",
+      "uuid": "2c190268-0ac9-45ad-b709-33bd7081e2bd",
+      "fileName": "donate-reward.mp3",
+      "sourcePath": "UI/Reward received",
+      "file": "assets\\resources\\audio\\donate-reward.mp3",
+      "bytes": 11208
+    }
+  ]
+}

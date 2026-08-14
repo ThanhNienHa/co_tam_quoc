@@ -1,0 +1,229 @@
+MarksmanBurst.png
+size: 1556,776
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+发光
+  rotate: true
+  xy: 950, 338
+  size: 127, 111
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+后坐力/后坐力烟_01
+  rotate: true
+  xy: 760, 304
+  size: 153, 113
+  orig: 512, 256
+  offset: 334, 44
+  index: -1
+后坐力/后坐力烟_02
+  rotate: true
+  xy: 489, 434
+  size: 340, 89
+  orig: 512, 256
+  offset: 152, 61
+  index: -1
+后坐力/后坐力烟_03
+  rotate: true
+  xy: 357, 383
+  size: 391, 130
+  orig: 512, 256
+  offset: 100, 57
+  index: -1
+后坐力/后坐力烟_04
+  rotate: true
+  xy: 179, 277
+  size: 497, 176
+  orig: 512, 256
+  offset: 15, 61
+  index: -1
+后坐力/后坐力烟_05
+  rotate: true
+  xy: 2, 276
+  size: 498, 175
+  orig: 512, 256
+  offset: 6, 66
+  index: -1
+后坐力/后坐力烟_06
+  rotate: true
+  xy: 941, 67
+  size: 243, 179
+  orig: 512, 256
+  offset: 7, 65
+  index: -1
+后坐力/后坐力烟_07
+  rotate: false
+  xy: 1341, 589
+  size: 213, 185
+  orig: 512, 256
+  offset: 2, 65
+  index: -1
+后坐力/后坐力烟_08
+  rotate: false
+  xy: 1341, 402
+  size: 197, 185
+  orig: 512, 256
+  offset: 6, 65
+  index: -1
+圆光
+  rotate: false
+  xy: 1245, 333
+  size: 82, 82
+  orig: 128, 128
+  offset: 23, 23
+  index: -1
+气流/气流_01
+  rotate: false
+  xy: 990, 541
+  size: 176, 233
+  orig: 256, 256
+  offset: 51, 6
+  index: -1
+气流/气流_02
+  rotate: false
+  xy: 1063, 313
+  size: 180, 226
+  orig: 256, 256
+  offset: 49, 16
+  index: -1
+气流/气流_03
+  rotate: true
+  xy: 1329, 229
+  size: 171, 223
+  orig: 256, 256
+  offset: 49, 8
+  index: -1
+气流/气流_04
+  rotate: false
+  xy: 1168, 543
+  size: 171, 231
+  orig: 256, 256
+  offset: 50, 8
+  index: -1
+蓄力烟/蓄力烟_01
+  rotate: false
+  xy: 467, 9
+  size: 28, 15
+  orig: 500, 500
+  offset: 80, 152
+  index: -1
+蓄力烟/蓄力烟_02
+  rotate: true
+  xy: 875, 312
+  size: 153, 73
+  orig: 500, 500
+  offset: 80, 93
+  index: -1
+蓄力烟/蓄力烟_03
+  rotate: true
+  xy: 1245, 417
+  size: 124, 83
+  orig: 500, 500
+  offset: 79, 137
+  index: -1
+蓄力烟/蓄力烟_04
+  rotate: false
+  xy: 558, 293
+  size: 200, 139
+  orig: 500, 500
+  offset: 75, 134
+  index: -1
+蓄力烟/蓄力烟_05
+  rotate: true
+  xy: 767, 10
+  size: 292, 172
+  orig: 500, 500
+  offset: 72, 139
+  index: -1
+蓄力烟/蓄力烟_06
+  rotate: true
+  xy: 783, 467
+  size: 307, 205
+  orig: 500, 500
+  offset: 76, 144
+  index: -1
+蓄力烟/蓄力烟_07
+  rotate: true
+  xy: 580, 459
+  size: 315, 201
+  orig: 500, 500
+  offset: 93, 153
+  index: -1
+蓄力烟/蓄力烟_08
+  rotate: true
+  xy: 148, 3
+  size: 271, 185
+  orig: 500, 500
+  offset: 147, 170
+  index: -1
+蓄力烟/蓄力烟_09
+  rotate: true
+  xy: 467, 26
+  size: 258, 164
+  orig: 500, 500
+  offset: 164, 191
+  index: -1
+蓄力烟/蓄力烟_10
+  rotate: true
+  xy: 2, 2
+  size: 272, 144
+  orig: 500, 500
+  offset: 163, 211
+  index: -1
+蓄力烟/蓄力烟_11
+  rotate: true
+  xy: 335, 13
+  size: 262, 130
+  orig: 500, 500
+  offset: 171, 222
+  index: -1
+蓄力烟/蓄力烟_12
+  rotate: true
+  xy: 633, 44
+  size: 247, 132
+  orig: 500, 500
+  offset: 186, 222
+  index: -1
+蓄力烟/蓄力烟_13
+  rotate: false
+  xy: 941, 2
+  size: 181, 63
+  orig: 500, 500
+  offset: 214, 281
+  index: -1
+蓄力烟/蓄力烟_14
+  rotate: true
+  xy: 495, 289
+  size: 143, 61
+  orig: 500, 500
+  offset: 257, 283
+  index: -1
+闪烁/闪烁_01
+  rotate: true
+  xy: 357, 286
+  size: 95, 136
+  orig: 256, 256
+  offset: 73, 56
+  index: -1
+闪烁/闪烁_02
+  rotate: false
+  xy: 1322, 11
+  size: 175, 216
+  orig: 256, 256
+  offset: 47, 26
+  index: -1
+闪烁/闪烁_03
+  rotate: false
+  xy: 1124, 117
+  size: 196, 194
+  orig: 256, 256
+  offset: 14, 30
+  index: -1
+闪烁/闪烁_04
+  rotate: true
+  xy: 1124, 4
+  size: 111, 106
+  orig: 256, 256
+  offset: 84, 80
+  index: -1

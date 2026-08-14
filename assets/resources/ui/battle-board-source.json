@@ -1,0 +1,11 @@
+{
+    "key":  "phone-board",
+    "file":  "assets/resources/ui/BattleBoardPhone.png",
+    "width":  630,
+    "height":  810,
+    "sources":  [
+                    "assets/resources/ui/recovered/BattleBackdrop.png",
+                    "assets/resources/ui/recovered/BattleVersus.png"
+                ],
+    "note":  "Derived portrait board texture composed only from recovered APK UI artwork."
+}

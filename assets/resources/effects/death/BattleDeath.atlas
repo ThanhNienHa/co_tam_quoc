@@ -1,0 +1,40 @@
+BattleDeath.png
+size: 491,218
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Fx_baodian
+  rotate: false
+  xy: 2, 8
+  size: 242, 208
+  orig: 256, 256
+  offset: 10, 39
+  index: -1
+Fx_yanqi
+  rotate: true
+  xy: 376, 84
+  size: 132, 113
+  orig: 132, 113
+  offset: 0, 0
+  index: -1
+光球
+  rotate: false
+  xy: 246, 88
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+拖尾
+  rotate: true
+  xy: 332, 32
+  size: 50, 103
+  orig: 54, 107
+  offset: 2, 0
+  index: -1
+粒子
+  rotate: false
+  xy: 246, 2
+  size: 84, 84
+  orig: 128, 128
+  offset: 22, 22
+  index: -1

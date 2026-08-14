@@ -1,0 +1,12 @@
+TankGround.png
+size: 311,329
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/attack/q
+  rotate: false
+  xy: 2, 2
+  size: 307, 325
+  orig: 340, 345
+  offset: 23, 12
+  index: -1

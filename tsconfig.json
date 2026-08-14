@@ -1,0 +1,18 @@
+{
+  "extends": "./temp/tsconfig.cocos.json",
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitOverride": true,
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM"],
+    "skipLibCheck": true
+  },
+  "include": ["assets/**/*.ts"],
+  "exclude": [
+    "build/**/*",
+    "build-windows-release/**/*",
+    "library/**/*",
+    "recovered-runtime/**/*",
+    "temp/**/*"
+  ]
+}

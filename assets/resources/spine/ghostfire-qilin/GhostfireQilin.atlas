@@ -1,0 +1,341 @@
+GhostfireQilin.png
+size: 602,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L shou 1
+  rotate: false
+  xy: 467, 68
+  size: 52, 57
+  orig: 52, 57
+  offset: 0, 0
+  index: -1
+L shou 2
+  rotate: true
+  xy: 484, 2
+  size: 36, 18
+  orig: 36, 19
+  offset: 0, 0
+  index: -1
+L shou 3
+  rotate: true
+  xy: 201, 2
+  size: 48, 38
+  orig: 48, 38
+  offset: 0, 0
+  index: -1
+L tui 1
+  rotate: true
+  xy: 504, 9
+  size: 29, 17
+  orig: 30, 18
+  offset: 1, 1
+  index: -1
+L tui 2
+  rotate: true
+  xy: 521, 49
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+L tui 3
+  rotate: false
+  xy: 555, 94
+  size: 45, 38
+  orig: 45, 38
+  offset: 0, 0
+  index: -1
+R shou  1
+  rotate: true
+  xy: 500, 136
+  size: 52, 56
+  orig: 52, 56
+  offset: 0, 0
+  index: -1
+R shou  2
+  rotate: true
+  xy: 444, 28
+  size: 40, 20
+  orig: 41, 20
+  offset: 0, 0
+  index: -1
+R shou  3
+  rotate: true
+  xy: 101, 2
+  size: 40, 55
+  orig: 40, 55
+  offset: 0, 0
+  index: -1
+R tui  1
+  rotate: false
+  xy: 555, 35
+  size: 35, 17
+  orig: 36, 17
+  offset: 1, 0
+  index: -1
+R tui  2
+  rotate: true
+  xy: 241, 4
+  size: 46, 41
+  orig: 46, 41
+  offset: 0, 0
+  index: -1
+R tui  3
+  rotate: true
+  xy: 219, 52
+  size: 51, 56
+  orig: 51, 56
+  offset: 0, 0
+  index: -1
+bizi
+  rotate: false
+  xy: 466, 40
+  size: 40, 26
+  orig: 40, 26
+  offset: 0, 0
+  index: -1
+er duo
+  rotate: false
+  xy: 521, 88
+  size: 32, 46
+  orig: 32, 46
+  offset: 0, 0
+  index: -1
+huxu
+  rotate: false
+  xy: 355, 111
+  size: 47, 26
+  orig: 47, 26
+  offset: 0, 0
+  index: -1
+lingdang1
+  rotate: false
+  xy: 364, 36
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+lingdang2
+  rotate: false
+  xy: 398, 2
+  size: 24, 28
+  orig: 24, 28
+  offset: 0, 0
+  index: -1
+lingdang3
+  rotate: false
+  xy: 332, 27
+  size: 30, 29
+  orig: 30, 29
+  offset: 0, 0
+  index: -1
+longjiao1
+  rotate: true
+  xy: 364, 72
+  size: 17, 38
+  orig: 17, 38
+  offset: 0, 0
+  index: -1
+longjiao2
+  rotate: true
+  xy: 219, 105
+  size: 42, 67
+  orig: 42, 67
+  offset: 0, 0
+  index: -1
+longjiao3
+  rotate: true
+  xy: 288, 106
+  size: 31, 65
+  orig: 31, 65
+  offset: 0, 0
+  index: -1
+longjiao4
+  rotate: true
+  xy: 364, 91
+  size: 18, 38
+  orig: 18, 38
+  offset: 0, 0
+  index: -1
+mao1
+  rotate: true
+  xy: 330, 2
+  size: 23, 35
+  orig: 23, 35
+  offset: 0, 0
+  index: -1
+mao2
+  rotate: false
+  xy: 555, 54
+  size: 45, 38
+  orig: 45, 38
+  offset: 0, 0
+  index: -1
+mao3
+  rotate: false
+  xy: 367, 2
+  size: 29, 32
+  orig: 30, 32
+  offset: 1, 0
+  index: -1
+mao4
+  rotate: true
+  xy: 404, 70
+  size: 55, 61
+  orig: 55, 61
+  offset: 0, 0
+  index: -1
+meimao1
+  rotate: false
+  xy: 158, 52
+  size: 59, 75
+  orig: 60, 75
+  offset: 1, 0
+  index: -1
+meimao3
+  rotate: false
+  xy: 558, 134
+  size: 38, 54
+  orig: 38, 54
+  offset: 0, 0
+  index: -1
+meixin
+  rotate: false
+  xy: 277, 54
+  size: 53, 49
+  orig: 53, 49
+  offset: 0, 0
+  index: -1
+shang e
+  rotate: false
+  xy: 288, 186
+  size: 114, 81
+  orig: 114, 81
+  offset: 0, 0
+  index: -1
+shangya
+  rotate: false
+  xy: 288, 139
+  size: 114, 45
+  orig: 114, 45
+  offset: 0, 0
+  index: -1
+shen ti 1
+  rotate: false
+  xy: 2, 125
+  size: 124, 142
+  orig: 124, 142
+  offset: 0, 0
+  index: -1
+shen ti 2
+  rotate: false
+  xy: 200, 149
+  size: 86, 118
+  orig: 86, 119
+  offset: 0, 1
+  index: -1
+touding
+  rotate: false
+  xy: 404, 127
+  size: 80, 51
+  orig: 84, 63
+  offset: 4, 12
+  index: -1
+weiba
+  rotate: false
+  xy: 128, 129
+  size: 70, 138
+  orig: 80, 151
+  offset: 10, 13
+  index: -1
+xiae
+  rotate: false
+  xy: 2, 3
+  size: 97, 120
+  orig: 97, 122
+  offset: 0, 2
+  index: -1
+xiang quan
+  rotate: true
+  xy: 404, 180
+  size: 87, 94
+  orig: 87, 94
+  offset: 0, 0
+  index: -1
+xiaya
+  rotate: true
+  xy: 500, 190
+  size: 77, 90
+  orig: 86, 90
+  offset: 3, 0
+  index: -1
+yan jing 1
+  rotate: false
+  xy: 403, 32
+  size: 39, 36
+  orig: 39, 36
+  offset: 0, 0
+  index: -1
+yan jing 2
+  rotate: false
+  xy: 457, 2
+  size: 25, 24
+  orig: 25, 24
+  offset: 0, 0
+  index: -1
+yan kuang 1
+  rotate: false
+  xy: 284, 18
+  size: 44, 34
+  orig: 44, 34
+  offset: 0, 0
+  index: -1
+yan kuang 2
+  rotate: true
+  xy: 424, 2
+  size: 24, 31
+  orig: 24, 31
+  offset: 0, 0
+  index: -1
+yan zhu 1
+  rotate: false
+  xy: 486, 166
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+yan zhu 2
+  rotate: true
+  xy: 466, 28
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+yan zhu 3
+  rotate: false
+  xy: 200, 138
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+zhuang shi 4
+  rotate: false
+  xy: 332, 58
+  size: 30, 46
+  orig: 30, 46
+  offset: 0, 0
+  index: -1
+zhuangshi 1
+  rotate: false
+  xy: 101, 44
+  size: 55, 79
+  orig: 55, 79
+  offset: 0, 0
+  index: -1
+zhuangshi 2
+  rotate: false
+  xy: 158, 2
+  size: 41, 48
+  orig: 41, 48
+  offset: 0, 0
+  index: -1

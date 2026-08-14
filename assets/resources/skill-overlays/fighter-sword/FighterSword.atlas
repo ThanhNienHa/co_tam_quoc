@@ -1,0 +1,12 @@
+FighterSword.png
+size: 217,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/jianqi
+  rotate: false
+  xy: 2, 2
+  size: 213, 190
+  orig: 241, 221
+  offset: 14, 18
+  index: -1

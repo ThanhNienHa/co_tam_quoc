@@ -1,0 +1,362 @@
+ZhangFei.png
+size: 126,876
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L 1
+  rotate: false
+  xy: 78, 11
+  size: 11, 9
+  orig: 13, 10
+  offset: 1, 1
+  index: -1
+L 1_1
+  rotate: false
+  xy: 107, 25
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+L 2
+  rotate: false
+  xy: 87, 814
+  size: 36, 39
+  orig: 36, 43
+  offset: 0, 0
+  index: -1
+L 3
+  rotate: true
+  xy: 65, 70
+  size: 40, 52
+  orig: 40, 52
+  offset: 0, 0
+  index: -1
+L jiao
+  rotate: false
+  xy: 87, 749
+  size: 34, 15
+  orig: 34, 15
+  offset: 0, 0
+  index: -1
+L2
+  rotate: true
+  xy: 69, 112
+  size: 64, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+R 1
+  rotate: false
+  xy: 30, 45
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+R 2
+  rotate: true
+  xy: 73, 178
+  size: 42, 46
+  orig: 42, 46
+  offset: 0, 0
+  index: -1
+R 3
+  rotate: false
+  xy: 76, 293
+  size: 48, 39
+  orig: 48, 39
+  offset: 0, 0
+  index: -1
+R jiao
+  rotate: true
+  xy: 48, 32
+  size: 26, 12
+  orig: 26, 12
+  offset: 0, 0
+  index: -1
+effect/skill2/Skill2_01
+  rotate: false
+  xy: 58, 2
+  size: 18, 18
+  orig: 77, 90
+  offset: 47, 65
+  index: -1
+effect/skill2/Skill2_02
+  rotate: true
+  xy: 63, 49
+  size: 19, 42
+  orig: 77, 90
+  offset: 39, 44
+  index: -1
+effect/skill2/Skill2_03
+  rotate: false
+  xy: 83, 474
+  size: 41, 50
+  orig: 77, 90
+  offset: 13, 32
+  index: -1
+effect/skill2/Skill2_04
+  rotate: false
+  xy: 75, 234
+  size: 49, 57
+  orig: 77, 90
+  offset: 11, 28
+  index: -1
+effect/skill2/Skill2_05
+  rotate: true
+  xy: 2, 126
+  size: 57, 65
+  orig: 77, 90
+  offset: 10, 25
+  index: -1
+effect/skill2/Skill2_06
+  rotate: true
+  xy: 2, 229
+  size: 58, 69
+  orig: 77, 90
+  offset: 10, 20
+  index: -1
+effect/skill2/Skill2_07
+  rotate: true
+  xy: 2, 544
+  size: 48, 79
+  orig: 77, 90
+  offset: 22, 10
+  index: -1
+effect/skill2/Skill2_08
+  rotate: true
+  xy: 2, 711
+  size: 39, 82
+  orig: 77, 90
+  offset: 21, 8
+  index: -1
+effect/skill2/Skill2_09
+  rotate: true
+  xy: 2, 752
+  size: 43, 83
+  orig: 77, 90
+  offset: 18, 6
+  index: -1
+effect/skill2/Skill2_10
+  rotate: true
+  xy: 2, 185
+  size: 42, 69
+  orig: 77, 90
+  offset: 11, 21
+  index: -1
+effect/skill2/Skill2_11
+  rotate: false
+  xy: 78, 401
+  size: 46, 71
+  orig: 77, 90
+  offset: 10, 19
+  index: -1
+effect/skill2/Skill2_12
+  rotate: true
+  xy: 2, 331
+  size: 50, 72
+  orig: 77, 90
+  offset: 9, 18
+  index: -1
+effect/skill2/Skill2_13
+  rotate: true
+  xy: 2, 383
+  size: 43, 73
+  orig: 77, 90
+  offset: 17, 17
+  index: -1
+effect/skill2/Skill2_14
+  rotate: true
+  xy: 2, 428
+  size: 44, 74
+  orig: 77, 90
+  offset: 17, 15
+  index: -1
+effect/skill2/Skill2_15
+  rotate: true
+  xy: 2, 474
+  size: 33, 78
+  orig: 77, 90
+  offset: 18, 11
+  index: -1
+effect/skill2/Skill2_16
+  rotate: true
+  xy: 2, 509
+  size: 33, 79
+  orig: 77, 90
+  offset: 18, 10
+  index: -1
+effect/skill2/Skill2_17
+  rotate: true
+  xy: 2, 594
+  size: 39, 80
+  orig: 77, 90
+  offset: 18, 9
+  index: -1
+effect/skill2/Skill2_18
+  rotate: true
+  xy: 2, 289
+  size: 40, 71
+  orig: 77, 90
+  offset: 18, 17
+  index: -1
+effect/skill2/Skill2_19
+  rotate: false
+  xy: 83, 526
+  size: 41, 65
+  orig: 77, 90
+  offset: 19, 14
+  index: -1
+effect/skill2/Skill2_20
+  rotate: true
+  xy: 2, 92
+  size: 32, 61
+  orig: 77, 90
+  offset: 19, 13
+  index: -1
+effect/skill2/Skill2_21
+  rotate: true
+  xy: 2, 58
+  size: 32, 44
+  orig: 77, 90
+  offset: 19, 12
+  index: -1
+effect/skill2/Skill2_22
+  rotate: false
+  xy: 62, 22
+  size: 31, 25
+  orig: 77, 90
+  offset: 19, 20
+  index: -1
+effect/skill2/Skill2_23
+  rotate: false
+  xy: 95, 12
+  size: 27, 11
+  orig: 77, 90
+  offset: 29, 25
+  index: -1
+effect/skill2/Skill2_24
+  rotate: true
+  xy: 95, 25
+  size: 22, 10
+  orig: 77, 90
+  offset: 43, 29
+  index: -1
+effect/skill2/Skill2_25
+  rotate: true
+  xy: 119, 96
+  size: 14, 5
+  orig: 77, 90
+  offset: 61, 32
+  index: -1
+fa lian jie
+  rotate: false
+  xy: 30, 32
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+hu zi
+  rotate: true
+  xy: 77, 334
+  size: 65, 47
+  orig: 67, 47
+  offset: 0, 0
+  index: -1
+jian jia
+  rotate: false
+  xy: 87, 855
+  size: 37, 19
+  orig: 37, 19
+  offset: 0, 0
+  index: -1
+jiu tan
+  rotate: false
+  xy: 2, 635
+  size: 80, 74
+  orig: 80, 74
+  offset: 0, 0
+  index: -1
+ku cha
+  rotate: false
+  xy: 87, 766
+  size: 35, 15
+  orig: 35, 15
+  offset: 0, 0
+  index: -1
+mei mao L
+  rotate: true
+  xy: 48, 60
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+mei mao R
+  rotate: false
+  xy: 107, 56
+  size: 17, 12
+  orig: 18, 13
+  offset: 0, 1
+  index: -1
+pao zi 1
+  rotate: false
+  xy: 30, 10
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+pao zi 2
+  rotate: true
+  xy: 2, 8
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+shen yi
+  rotate: false
+  xy: 2, 797
+  size: 83, 77
+  orig: 83, 77
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 87, 783
+  size: 36, 29
+  orig: 36, 30
+  offset: 0, 0
+  index: -1
+tou fa
+  rotate: false
+  xy: 2, 30
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+wu qi
+  rotate: false
+  xy: 86, 593
+  size: 38, 154
+  orig: 38, 154
+  offset: 0, 0
+  index: -1
+yao shi
+  rotate: false
+  xy: 73, 222
+  size: 47, 10
+  orig: 47, 11
+  offset: 0, 1
+  index: -1
+yao shi 1
+  rotate: true
+  xy: 107, 35
+  size: 19, 16
+  orig: 19, 16
+  offset: 0, 0
+  index: -1
+yao shi 2
+  rotate: true
+  xy: 48, 73
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1

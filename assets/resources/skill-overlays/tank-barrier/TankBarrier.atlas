@@ -1,0 +1,26 @@
+TankBarrier.png
+size: 345,862
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Fx_toukui
+  rotate: false
+  xy: 2, 2
+  size: 307, 256
+  orig: 336, 274
+  offset: 11, 9
+  index: -1
+Fx_toukui1
+  rotate: false
+  xy: 2, 260
+  size: 310, 255
+  orig: 336, 273
+  offset: 11, 9
+  index: -1
+Fx_toukui2
+  rotate: true
+  xy: 2, 517
+  size: 343, 341
+  orig: 371, 341
+  offset: 12, 0
+  index: -1

@@ -1,0 +1,25 @@
+{
+  "platform": "web-desktop",
+  "debug": false,
+  "sourceMaps": false,
+  "buildPath": "project://build/web-desktop",
+  "outputName": "web-desktop",
+  "name": "Song Phe - Chien Truong Binh Luan",
+  "startScene": "28d1bb83-6286-4de2-9aa6-9a9e80ded312",
+  "scenes": [
+    {
+      "url": "db://assets/Scene/Main.scene",
+      "uuid": "28d1bb83-6286-4de2-9aa6-9a9e80ded312"
+    }
+  ],
+  "md5Cache": false,
+  "packages": {
+    "web-desktop": {
+      "useWebGPU": false,
+      "resolution": {
+        "designWidth": 720,
+        "designHeight": 1558
+      }
+    }
+  }
+}

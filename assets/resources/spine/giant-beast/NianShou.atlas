@@ -1,0 +1,530 @@
+NianShou.png
+size: 427,1031
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L shou 1
+  rotate: false
+  xy: 195, 271
+  size: 62, 68
+  orig: 62, 68
+  offset: 0, 0
+  index: -1
+L shou 2
+  rotate: false
+  xy: 246, 7
+  size: 43, 22
+  orig: 43, 22
+  offset: 0, 0
+  index: -1
+L shou 3
+  rotate: true
+  xy: 240, 679
+  size: 58, 46
+  orig: 58, 46
+  offset: 0, 0
+  index: -1
+L tui 1
+  rotate: true
+  xy: 336, 14
+  size: 35, 19
+  orig: 35, 19
+  offset: 0, 0
+  index: -1
+L tui 2
+  rotate: false
+  xy: 249, 177
+  size: 44, 38
+  orig: 44, 38
+  offset: 0, 0
+  index: -1
+L tui 3
+  rotate: true
+  xy: 198, 3
+  size: 54, 46
+  orig: 54, 46
+  offset: 0, 0
+  index: -1
+R shou  1
+  rotate: false
+  xy: 259, 274
+  size: 62, 65
+  orig: 62, 65
+  offset: 0, 0
+  index: -1
+R shou  2
+  rotate: false
+  xy: 323, 222
+  size: 48, 23
+  orig: 48, 23
+  offset: 0, 0
+  index: -1
+R shou  3
+  rotate: false
+  xy: 198, 125
+  size: 46, 62
+  orig: 46, 62
+  offset: 0, 0
+  index: -1
+R tui  1
+  rotate: false
+  xy: 312, 739
+  size: 41, 18
+  orig: 41, 18
+  offset: 0, 0
+  index: -1
+R tui  2
+  rotate: false
+  xy: 323, 247
+  size: 54, 48
+  orig: 54, 48
+  offset: 0, 0
+  index: -1
+R tui  3
+  rotate: false
+  xy: 323, 297
+  size: 61, 64
+  orig: 61, 64
+  offset: 0, 0
+  index: -1
+biaopao
+  rotate: true
+  xy: 134, 147
+  size: 26, 40
+  orig: 26, 40
+  offset: 0, 0
+  index: -1
+bizi
+  rotate: true
+  xy: 288, 128
+  size: 47, 30
+  orig: 47, 30
+  offset: 0, 0
+  index: -1
+effect/skill10/技能10_亮角/10_016
+  rotate: false
+  xy: 121, 679
+  size: 117, 149
+  orig: 124, 151
+  offset: 7, 2
+  index: -1
+effect/skill10/技能10_亮角2/102_016
+  rotate: true
+  xy: 185, 435
+  size: 97, 125
+  orig: 124, 151
+  offset: 7, 15
+  index: -1
+effect/skill10/技能10_闪电/101_000
+  rotate: false
+  xy: 368, 91
+  size: 41, 42
+  orig: 77, 75
+  offset: 20, 17
+  index: -1
+effect/skill10/技能10_闪电/101_001
+  rotate: true
+  xy: 367, 48
+  size: 41, 42
+  orig: 77, 75
+  offset: 20, 17
+  index: -1
+effect/skill10/技能10_闪电/101_002
+  rotate: true
+  xy: 366, 135
+  size: 42, 43
+  orig: 77, 75
+  offset: 20, 13
+  index: -1
+effect/skill10/技能10_闪电/101_003
+  rotate: false
+  xy: 357, 5
+  size: 43, 41
+  orig: 77, 75
+  offset: 18, 17
+  index: -1
+effect/skill10/技能10_闪电/101_004
+  rotate: false
+  xy: 386, 314
+  size: 39, 47
+  orig: 77, 75
+  offset: 22, 12
+  index: -1
+effect/skill10/技能10_闪电/101_005
+  rotate: true
+  xy: 246, 127
+  size: 48, 40
+  orig: 77, 75
+  offset: 16, 17
+  index: -1
+effect/skill10/技能10_闪电/101_006
+  rotate: false
+  xy: 323, 180
+  size: 48, 40
+  orig: 77, 75
+  offset: 16, 17
+  index: -1
+effect/skill10/技能10_闪电/101_007
+  rotate: true
+  xy: 373, 179
+  size: 40, 48
+  orig: 77, 75
+  offset: 22, 12
+  index: -1
+effect/skill10/技能10_闪电/101_008
+  rotate: true
+  xy: 388, 447
+  size: 47, 37
+  orig: 77, 75
+  offset: 17, 18
+  index: -1
+effect/skill10/技能10_闪电/101_009
+  rotate: false
+  xy: 244, 78
+  size: 38, 45
+  orig: 77, 75
+  offset: 23, 15
+  index: -1
+effect/skill10/技能10_闪电/101_010
+  rotate: true
+  xy: 246, 31
+  size: 45, 38
+  orig: 77, 75
+  offset: 19, 18
+  index: -1
+effect/skill10/技能10_闪电/101_011
+  rotate: true
+  xy: 389, 363
+  size: 45, 35
+  orig: 77, 75
+  offset: 19, 19
+  index: -1
+effect/skill10/技能10_闪电/101_012
+  rotate: false
+  xy: 386, 266
+  size: 39, 46
+  orig: 77, 75
+  offset: 21, 14
+  index: -1
+effect/skill10/技能10_闪电/101_013
+  rotate: false
+  xy: 320, 94
+  size: 46, 39
+  orig: 77, 75
+  offset: 19, 19
+  index: -1
+effect/skill10/技能10_闪电/101_014
+  rotate: true
+  xy: 327, 51
+  size: 41, 38
+  orig: 77, 75
+  offset: 20, 18
+  index: -1
+effect/skill10/技能10_闪电/101_015
+  rotate: false
+  xy: 286, 34
+  size: 39, 45
+  orig: 77, 75
+  offset: 22, 13
+  index: -1
+effect/skill10/技能10_闪电2/102_001
+  rotate: false
+  xy: 2, 375
+  size: 61, 248
+  orig: 180, 254
+  offset: 59, 0
+  index: -1
+effect/skill10/技能10_闪电2/102_002
+  rotate: false
+  xy: 62, 147
+  size: 70, 224
+  orig: 180, 254
+  offset: 51, 8
+  index: -1
+effect/skill10/技能10_闪电2/102_003
+  rotate: false
+  xy: 65, 373
+  size: 56, 250
+  orig: 180, 254
+  offset: 62, 0
+  index: -1
+effect/skill10/技能10_闪电2/102_004
+  rotate: false
+  xy: 123, 453
+  size: 60, 224
+  orig: 180, 254
+  offset: 55, 7
+  index: -1
+effect/skill10/技能10_闪电2/102_005
+  rotate: false
+  xy: 2, 122
+  size: 58, 251
+  orig: 180, 254
+  offset: 61, 0
+  index: -1
+er duo
+  rotate: false
+  xy: 389, 553
+  size: 36, 52
+  orig: 36, 52
+  offset: 0, 0
+  index: -1
+huxu
+  rotate: true
+  xy: 393, 899
+  size: 50, 30
+  orig: 50, 30
+  offset: 0, 0
+  index: -1
+lingdang1
+  rotate: false
+  xy: 320, 135
+  size: 44, 43
+  orig: 44, 43
+  offset: 0, 0
+  index: -1
+lingdang2
+  rotate: true
+  xy: 393, 951
+  size: 28, 32
+  orig: 28, 32
+  offset: 0, 0
+  index: -1
+lingdang3
+  rotate: false
+  xy: 389, 410
+  size: 36, 35
+  orig: 36, 35
+  offset: 0, 0
+  index: -1
+longjiao1
+  rotate: false
+  xy: 284, 81
+  size: 20, 44
+  orig: 20, 44
+  offset: 0, 0
+  index: -1
+longjiao2
+  rotate: false
+  xy: 198, 189
+  size: 49, 80
+  orig: 49, 80
+  offset: 0, 0
+  index: -1
+longjiao3
+  rotate: false
+  xy: 389, 607
+  size: 36, 76
+  orig: 36, 76
+  offset: 0, 0
+  index: -1
+longjiao4
+  rotate: true
+  xy: 291, 12
+  size: 20, 43
+  orig: 20, 43
+  offset: 0, 0
+  index: -1
+mao1
+  rotate: false
+  xy: 295, 193
+  size: 26, 40
+  orig: 26, 40
+  offset: 0, 0
+  index: -1
+mao2
+  rotate: true
+  xy: 134, 334
+  size: 52, 45
+  orig: 52, 45
+  offset: 0, 0
+  index: -1
+mao3
+  rotate: true
+  xy: 243, 830
+  size: 33, 34
+  orig: 35, 34
+  offset: 2, 0
+  index: -1
+mao4
+  rotate: false
+  xy: 134, 175
+  size: 62, 72
+  orig: 62, 72
+  offset: 0, 0
+  index: -1
+meimao1
+  rotate: false
+  xy: 240, 739
+  size: 70, 89
+  orig: 72, 89
+  offset: 2, 0
+  index: -1
+meimao3
+  rotate: false
+  xy: 198, 59
+  size: 44, 64
+  orig: 44, 64
+  offset: 0, 0
+  index: -1
+meixin
+  rotate: true
+  xy: 123, 388
+  size: 63, 56
+  orig: 63, 56
+  offset: 0, 0
+  index: -1
+piaodai1
+  rotate: false
+  xy: 2, 625
+  size: 117, 203
+  orig: 117, 203
+  offset: 0, 0
+  index: -1
+piaodai2
+  rotate: false
+  xy: 2, 830
+  size: 239, 199
+  orig: 239, 199
+  offset: 0, 0
+  index: -1
+shang e
+  rotate: true
+  xy: 290, 547
+  size: 136, 97
+  orig: 136, 97
+  offset: 0, 0
+  index: -1
+shangya
+  rotate: false
+  xy: 288, 685
+  size: 137, 52
+  orig: 137, 53
+  offset: 0, 1
+  index: -1
+shen ti 1
+  rotate: false
+  xy: 243, 865
+  size: 148, 164
+  orig: 148, 164
+  offset: 0, 0
+  index: -1
+shen ti 2
+  rotate: false
+  xy: 185, 534
+  size: 103, 143
+  orig: 103, 145
+  offset: 0, 2
+  index: -1
+tongqian
+  rotate: false
+  xy: 2, 2
+  size: 78, 118
+  orig: 78, 118
+  offset: 0, 0
+  index: -1
+touding
+  rotate: false
+  xy: 292, 363
+  size: 95, 59
+  orig: 100, 73
+  offset: 5, 14
+  index: -1
+weiba
+  rotate: false
+  xy: 312, 424
+  size: 74, 121
+  orig: 74, 121
+  offset: 0, 0
+  index: -1
+xiae
+  rotate: false
+  xy: 82, 3
+  size: 114, 142
+  orig: 115, 145
+  offset: 1, 3
+  index: -1
+xiang quan
+  rotate: true
+  xy: 312, 759
+  size: 104, 113
+  orig: 104, 113
+  offset: 0, 0
+  index: -1
+xiaya
+  rotate: true
+  xy: 181, 341
+  size: 92, 109
+  orig: 103, 109
+  offset: 4, 0
+  index: -1
+yan jing 1
+  rotate: false
+  xy: 379, 221
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+yan jing 2
+  rotate: false
+  xy: 279, 836
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+yan kuang 1
+  rotate: true
+  xy: 249, 217
+  size: 52, 41
+  orig: 52, 41
+  offset: 0, 0
+  index: -1
+yan kuang 2
+  rotate: false
+  xy: 292, 235
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+yan zhu 1
+  rotate: false
+  xy: 295, 177
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+yan zhu 2
+  rotate: true
+  xy: 290, 534
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+yan zhu 3
+  rotate: false
+  xy: 311, 180
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+zhuang shi 4
+  rotate: false
+  xy: 393, 981
+  size: 32, 48
+  orig: 32, 48
+  offset: 0, 0
+  index: -1
+zhuangshi 1
+  rotate: false
+  xy: 134, 249
+  size: 59, 83
+  orig: 59, 83
+  offset: 0, 0
+  index: -1
+zhuangshi 2
+  rotate: false
+  xy: 388, 496
+  size: 37, 49
+  orig: 37, 49
+  offset: 0, 0
+  index: -1

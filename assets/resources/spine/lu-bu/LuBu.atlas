@@ -1,0 +1,292 @@
+LuBu.png
+size: 1094,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L 1
+  rotate: false
+  xy: 253, 5
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+L 2
+  rotate: true
+  xy: 1027, 24
+  size: 60, 62
+  orig: 60, 62
+  offset: 0, 0
+  index: -1
+L 3
+  rotate: false
+  xy: 830, 8
+  size: 52, 67
+  orig: 52, 67
+  offset: 0, 0
+  index: -1
+R 1
+  rotate: false
+  xy: 263, 6
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+R 2
+  rotate: true
+  xy: 884, 6
+  size: 69, 49
+  orig: 69, 49
+  offset: 0, 0
+  index: -1
+SQ-1
+  rotate: true
+  xy: 80, 42
+  size: 225, 68
+  orig: 228, 68
+  offset: 0, 0
+  index: -1
+dou peng
+  rotate: false
+  xy: 150, 44
+  size: 132, 88
+  orig: 132, 88
+  offset: 0, 0
+  index: -1
+effect/shenbing/Sb_01
+  rotate: false
+  xy: 266, 204
+  size: 175, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_02
+  rotate: false
+  xy: 792, 204
+  size: 164, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_03
+  rotate: false
+  xy: 638, 75
+  size: 169, 62
+  orig: 201, 80
+  offset: 25, 13
+  index: -1
+effect/shenbing/Sb_04
+  rotate: false
+  xy: 485, 10
+  size: 172, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_05
+  rotate: false
+  xy: 618, 204
+  size: 172, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_06
+  rotate: false
+  xy: 443, 204
+  size: 173, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_07
+  rotate: false
+  xy: 461, 75
+  size: 175, 62
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_08
+  rotate: false
+  xy: 266, 139
+  size: 175, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_09
+  rotate: false
+  xy: 792, 139
+  size: 164, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_10
+  rotate: false
+  xy: 809, 77
+  size: 164, 60
+  orig: 201, 80
+  offset: 25, 15
+  index: -1
+effect/shenbing/Sb_11
+  rotate: false
+  xy: 659, 11
+  size: 169, 62
+  orig: 201, 80
+  offset: 25, 13
+  index: -1
+effect/shenbing/Sb_12
+  rotate: false
+  xy: 618, 139
+  size: 172, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_13
+  rotate: false
+  xy: 311, 8
+  size: 172, 64
+  orig: 201, 80
+  offset: 25, 11
+  index: -1
+effect/shenbing/Sb_14
+  rotate: false
+  xy: 443, 139
+  size: 173, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+effect/shenbing/Sb_15
+  rotate: false
+  xy: 284, 74
+  size: 175, 63
+  orig: 201, 80
+  offset: 25, 12
+  index: -1
+fa guan
+  rotate: true
+  xy: 186, 13
+  size: 29, 42
+  orig: 29, 44
+  offset: 0, 0
+  index: -1
+jiao L
+  rotate: false
+  xy: 201, 5
+  size: 16, 6
+  orig: 16, 6
+  offset: 0, 0
+  index: -1
+jiao R
+  rotate: false
+  xy: 219, 6
+  size: 15, 5
+  orig: 15, 5
+  offset: 0, 0
+  index: -1
+ku zi
+  rotate: false
+  xy: 130, 16
+  size: 54, 24
+  orig: 54, 40
+  offset: 0, 0
+  index: -1
+mao L
+  rotate: true
+  xy: 975, 86
+  size: 57, 116
+  orig: 78, 119
+  offset: 21, 3
+  index: -1
+mei mao L
+  rotate: true
+  xy: 186, 3
+  size: 8, 13
+  orig: 8, 13
+  offset: 0, 0
+  index: -1
+mei mao R
+  rotate: false
+  xy: 236, 2
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+mojing
+  rotate: false
+  xy: 272, 22
+  size: 37, 20
+  orig: 37, 20
+  offset: 0, 0
+  index: -1
+nao R
+  rotate: true
+  xy: 150, 134
+  size: 133, 114
+  orig: 137, 114
+  offset: 4, 0
+  index: -1
+shen ti
+  rotate: true
+  xy: 958, 145
+  size: 122, 85
+  orig: 122, 85
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 1045, 216
+  size: 47, 51
+  orig: 49, 51
+  offset: 0, 0
+  index: -1
+wu qi
+  rotate: false
+  xy: 2, 58
+  size: 76, 209
+  orig: 76, 209
+  offset: 0, 0
+  index: -1
+xiaolian
+  rotate: true
+  xy: 284, 49
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+xiu zi 1
+  rotate: false
+  xy: 975, 8
+  size: 50, 76
+  orig: 50, 76
+  offset: 0, 0
+  index: -1
+xiu zi 2
+  rotate: true
+  xy: 2, 2
+  size: 54, 76
+  orig: 54, 76
+  offset: 0, 0
+  index: -1
+yao shi
+  rotate: false
+  xy: 273, 2
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+yao shi L
+  rotate: true
+  xy: 230, 16
+  size: 26, 40
+  orig: 28, 40
+  offset: 1, 0
+  index: -1
+yao shi R
+  rotate: false
+  xy: 80, 3
+  size: 48, 37
+  orig: 48, 37
+  offset: 0, 0
+  index: -1
+yao xian
+  rotate: false
+  xy: 130, 5
+  size: 54, 9
+  orig: 54, 9
+  offset: 0, 0
+  index: -1

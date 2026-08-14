@@ -1,0 +1,82 @@
+MarksmanTrail.png
+size: 1851,482
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/Bullet_blue/Bullet_blue_01
+  rotate: false
+  xy: 1353, 3
+  size: 177, 110
+  orig: 512, 256
+  offset: 52, 73
+  index: -1
+effect/Bullet_blue/Bullet_blue_02
+  rotate: true
+  xy: 376, 6
+  size: 474, 159
+  orig: 512, 256
+  offset: 28, 49
+  index: -1
+effect/Bullet_blue/Bullet_blue_03
+  rotate: true
+  xy: 722, 20
+  size: 460, 187
+  orig: 512, 256
+  offset: 33, 34
+  index: -1
+effect/Bullet_blue/Bullet_blue_04
+  rotate: true
+  xy: 2, 2
+  size: 478, 186
+  orig: 512, 256
+  offset: 25, 36
+  index: -1
+effect/Bullet_blue/Bullet_blue_05
+  rotate: false
+  xy: 1353, 310
+  size: 496, 170
+  orig: 512, 256
+  offset: 15, 47
+  index: -1
+effect/Bullet_blue/Bullet_blue_06
+  rotate: true
+  xy: 190, 4
+  size: 476, 184
+  orig: 512, 256
+  offset: 36, 36
+  index: -1
+effect/Bullet_blue/Bullet_blue_07
+  rotate: true
+  xy: 537, 10
+  size: 470, 183
+  orig: 512, 256
+  offset: 42, 25
+  index: -1
+effect/Bullet_blue/Bullet_blue_08
+  rotate: false
+  xy: 1353, 115
+  size: 494, 193
+  orig: 512, 256
+  offset: 18, 25
+  index: -1
+effect/Bullet_blue/Bullet_blue_09
+  rotate: true
+  xy: 1101, 68
+  size: 412, 61
+  orig: 512, 256
+  offset: 81, 91
+  index: -1
+effect/Bullet_blue/Bullet_blue_10
+  rotate: true
+  xy: 911, 24
+  size: 456, 188
+  orig: 512, 256
+  offset: 18, 37
+  index: -1
+effect/Bullet_blue/Bullet_blue_11
+  rotate: true
+  xy: 1164, 83
+  size: 397, 187
+  orig: 512, 256
+  offset: 59, 42
+  index: -1

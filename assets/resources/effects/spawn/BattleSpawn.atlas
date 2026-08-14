@@ -1,0 +1,54 @@
+BattleSpawn.png
+size: 1150,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+底烟_01
+  rotate: true
+  xy: 1097, 25
+  size: 101, 51
+  orig: 256, 200
+  offset: 79, 71
+  index: -1
+底烟_02
+  rotate: false
+  xy: 749, 12
+  size: 174, 114
+  orig: 256, 200
+  offset: 41, 46
+  index: -1
+底烟_03
+  rotate: false
+  xy: 569, 8
+  size: 178, 118
+  orig: 256, 200
+  offset: 40, 44
+  index: -1
+底烟_04
+  rotate: false
+  xy: 384, 9
+  size: 183, 117
+  orig: 256, 200
+  offset: 38, 46
+  index: -1
+底烟_05
+  rotate: false
+  xy: 195, 4
+  size: 187, 122
+  orig: 256, 200
+  offset: 36, 43
+  index: -1
+底烟_06
+  rotate: false
+  xy: 2, 2
+  size: 191, 124
+  orig: 256, 200
+  offset: 35, 42
+  index: -1
+底烟_07
+  rotate: false
+  xy: 925, 30
+  size: 170, 96
+  orig: 256, 200
+  offset: 43, 54
+  index: -1

@@ -1,0 +1,61 @@
+LevelUp.png
+size: 792,415
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoqi_01
+  rotate: false
+  xy: 2, 2
+  size: 180, 183
+  orig: 300, 300
+  offset: 57, 55
+  index: -1
+baoqi_02
+  rotate: true
+  xy: 184, 5
+  size: 180, 197
+  orig: 300, 300
+  offset: 57, 51
+  index: -1
+baoqi_03
+  rotate: false
+  xy: 383, 4
+  size: 180, 186
+  orig: 300, 300
+  offset: 57, 64
+  index: -1
+baoqi_04
+  rotate: true
+  xy: 565, 13
+  size: 180, 206
+  orig: 300, 300
+  offset: 57, 53
+  index: -1
+baoqi_05
+  rotate: false
+  xy: 616, 195
+  size: 174, 218
+  orig: 300, 300
+  offset: 63, 51
+  index: -1
+baoqi_06
+  rotate: false
+  xy: 430, 196
+  size: 184, 217
+  orig: 300, 300
+  offset: 63, 55
+  index: -1
+baoqi_07
+  rotate: false
+  xy: 217, 192
+  size: 211, 221
+  orig: 300, 300
+  offset: 57, 53
+  index: -1
+baoqi_08
+  rotate: false
+  xy: 2, 187
+  size: 213, 226
+  orig: 300, 300
+  offset: 57, 51
+  index: -1

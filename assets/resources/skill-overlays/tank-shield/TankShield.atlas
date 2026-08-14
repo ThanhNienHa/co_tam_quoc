@@ -1,0 +1,110 @@
+TankShield.png
+size: 583,917
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/shengdun/sd_01
+  rotate: true
+  xy: 190, 191
+  size: 183, 187
+  orig: 281, 256
+  offset: 48, 29
+  index: -1
+effect/shengdun/sd_03
+  rotate: true
+  xy: 196, 376
+  size: 182, 189
+  orig: 281, 256
+  offset: 50, 28
+  index: -1
+effect/shengdun/sd_05
+  rotate: true
+  xy: 388, 555
+  size: 178, 191
+  orig: 281, 256
+  offset: 55, 27
+  index: -1
+effect/shengdun/sd_07
+  rotate: true
+  xy: 2, 741
+  size: 174, 192
+  orig: 281, 256
+  offset: 60, 26
+  index: -1
+effect/shengdun/sd_09
+  rotate: true
+  xy: 2, 562
+  size: 177, 192
+  orig: 281, 256
+  offset: 58, 25
+  index: -1
+effect/shengdun/sd_11
+  rotate: true
+  xy: 2, 381
+  size: 179, 192
+  orig: 281, 256
+  offset: 57, 24
+  index: -1
+effect/shengdun/sd_13
+  rotate: true
+  xy: 379, 188
+  size: 181, 201
+  orig: 281, 256
+  offset: 56, 14
+  index: -1
+effect/shengdun/sd_15
+  rotate: true
+  xy: 387, 371
+  size: 182, 187
+  orig: 281, 256
+  offset: 55, 28
+  index: -1
+effect/shengdun/sd_17
+  rotate: true
+  xy: 378, 2
+  size: 184, 191
+  orig: 281, 256
+  offset: 54, 30
+  index: -1
+effect/shengdun/sd_19
+  rotate: true
+  xy: 189, 4
+  size: 185, 187
+  orig: 281, 256
+  offset: 53, 30
+  index: -1
+effect/shengdun/sd_21
+  rotate: false
+  xy: 2, 10
+  size: 185, 185
+  orig: 281, 256
+  offset: 51, 33
+  index: -1
+effect/shengdun/sd_23
+  rotate: true
+  xy: 196, 739
+  size: 176, 199
+  orig: 281, 256
+  offset: 50, 19
+  index: -1
+effect/shengdun/sd_25
+  rotate: true
+  xy: 196, 560
+  size: 177, 190
+  orig: 281, 256
+  offset: 49, 27
+  index: -1
+effect/shengdun/sd_27
+  rotate: true
+  xy: 397, 735
+  size: 180, 184
+  orig: 281, 256
+  offset: 48, 32
+  index: -1
+effect/shengdun/sd_29
+  rotate: true
+  xy: 2, 197
+  size: 182, 186
+  orig: 281, 256
+  offset: 47, 30
+  index: -1

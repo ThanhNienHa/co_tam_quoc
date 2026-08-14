@@ -1,0 +1,2954 @@
+{
+  "generatedAt": "2026-08-07T12:31:41.981Z",
+  "source": "recovered-runtime/Actor",
+  "sourceFileCount": 256,
+  "counts": {
+    "total": 118,
+    "heroes": 107,
+    "bosses": 11,
+    "alreadyExtracted": 17
+  },
+  "actors": [
+    {
+      "scope": "boss",
+      "family": "冰甲蟹",
+      "sourcePath": "BOSS/冰甲蟹/不导出/冰甲蟹",
+      "sourceUuids": {
+        "skeleton": "3amdWLrfhH74IY4un1ir/H",
+        "atlas": "0foEtTA9BA15/GnB+DnLas",
+        "image": "fdSdhJz59GP6cuBoP61K+B"
+      },
+      "spineVersion": "3.8.99",
+      "width": 590,
+      "height": 492.13,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_X",
+        "Birth",
+        "Die",
+        "Run",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "boss",
+      "family": "冰盾虾",
+      "sourcePath": "BOSS/冰盾虾/不导出/冰盾虾",
+      "sourceUuids": {
+        "skeleton": "6b7FWKj2lAEpc+lEVRDzxY",
+        "atlas": "21oO3JOEVNKpBiaXyH4+3u",
+        "image": "56+8VCzw9DBY5/w2WxbDK+"
+      },
+      "spineVersion": "3.8.99",
+      "width": 267,
+      "height": 485.56,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Birth",
+        "Die",
+        "Die_2",
+        "Run",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "boss",
+      "family": "年兽",
+      "sourcePath": "BOSS/年兽/不导出/年兽",
+      "sourceUuids": {
+        "skeleton": "eeaZiiuTxMu5sh9GUO3DKj",
+        "atlas": "19tvhDoJhEO7A6PFCt93s5",
+        "image": "8dZJsDMKVDNZFzdbG+vnS+"
+      },
+      "spineVersion": "3.8.99",
+      "width": 517.86,
+      "height": 443.83,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Birth",
+        "Die",
+        "Run",
+        "Skill2",
+        "Skill3",
+        "Skill4",
+        "Skill5",
+        "Skill6",
+        "Skill7",
+        "Stand"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\giant-beast\\NianShou.json",
+        "atlas": "assets\\resources\\spine\\giant-beast\\NianShou.atlas",
+        "png": "assets\\resources\\spine\\giant-beast\\NianShou.png"
+      }
+    },
+    {
+      "scope": "boss",
+      "family": "幽火麒麟",
+      "sourcePath": "BOSS/幽火麒麟/不导出/幽火麒麟",
+      "sourceUuids": {
+        "skeleton": "dbZJXCE51FRK9cFJQ1+TgM",
+        "atlas": "5bZSDwHs5JjLHGzB//CVr8",
+        "image": "7dpMbvmatGZbuIjSaXiR2H"
+      },
+      "spineVersion": "3.8.99",
+      "width": 562.97,
+      "height": 446,
+      "animations": [
+        "Die",
+        "Run",
+        "Skill1",
+        "Skill1_X",
+        "Skill2",
+        "Skill3",
+        "Skill4",
+        "Skill5",
+        "Skill6",
+        "Stand"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\ghostfire-qilin\\GhostfireQilin.json",
+        "atlas": "assets\\resources\\spine\\ghostfire-qilin\\GhostfireQilin.atlas",
+        "png": "assets\\resources\\spine\\ghostfire-qilin\\GhostfireQilin.png"
+      }
+    },
+    {
+      "scope": "boss",
+      "family": "敖光",
+      "sourcePath": "BOSS/敖光/不导出/敖光",
+      "sourceUuids": {
+        "skeleton": "03OyTv9QxEuq7bQd6TOg78",
+        "atlas": "4eLkxleEZDTbpRN/wBJVKg",
+        "image": "0drN78/vpI27KGjHyOxcv3"
+      },
+      "spineVersion": "3.8.99",
+      "width": 531.44,
+      "height": 379,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Birth",
+        "Die",
+        "Skill2",
+        "Skill3",
+        "Skill6",
+        "Skill8",
+        "Skill10",
+        "Skill11",
+        "Skill13",
+        "Skill14",
+        "Skill15",
+        "Skill17",
+        "Skill18",
+        "Skill20",
+        "Skill21",
+        "Skill22",
+        "Skill23",
+        "Skill24",
+        "Stand"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\neutral-boss\\AoGuang.json",
+        "atlas": "assets\\resources\\spine\\neutral-boss\\AoGuang.atlas",
+        "png": "assets\\resources\\spine\\neutral-boss\\AoGuang.png"
+      }
+    },
+    {
+      "scope": "boss",
+      "family": "敖润",
+      "sourcePath": "BOSS/敖润/不导出/敖润",
+      "sourceUuids": {
+        "skeleton": "65+moJD+ZNcYg/WyYXU9VI",
+        "atlas": "48WQ/me/5OG4meBG2kqjVk",
+        "image": "e2oMPTYNxBapzBHViH6qez"
+      },
+      "spineVersion": "3.8.99",
+      "width": 694,
+      "height": 488,
+      "animations": [
+        "Die",
+        "Skill1",
+        "Skill2",
+        "Skill3",
+        "Skill4",
+        "Skill5",
+        "Skill6",
+        "Skill7_1",
+        "Skill7_2",
+        "Skill7_3",
+        "Skill8",
+        "Skill9",
+        "Skill10",
+        "Skill12",
+        "Skill13",
+        "Skill14",
+        "Skill15",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "boss",
+      "family": "敖钦",
+      "sourcePath": "BOSS/敖钦/不导出/敖钦",
+      "sourceUuids": {
+        "skeleton": "28ULSxF+VEr4S06lrscrPn",
+        "atlas": "16t4VdX1JHPKb1CiCmbbYv",
+        "image": "c62GkseXtHn6wT/Nym720/"
+      },
+      "spineVersion": "3.8.99",
+      "width": 787.71,
+      "height": 786.4,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_X",
+        "Attack_X",
+        "Birth",
+        "Die",
+        "Skill2",
+        "Skill3",
+        "Skill5",
+        "Skill6",
+        "Skill7",
+        "Skill8",
+        "Skill9",
+        "Skill11",
+        "Skill12",
+        "Skill13",
+        "Skill14",
+        "Skill16",
+        "Skill17",
+        "Skill32",
+        "Skill34",
+        "Skill35",
+        "Skill36",
+        "Skill37",
+        "Skill37_2",
+        "Stand"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\ao-qin\\AoQin.json",
+        "atlas": "assets\\resources\\spine\\ao-qin\\AoQin.atlas",
+        "png": "assets\\resources\\spine\\ao-qin\\AoQin.png"
+      }
+    },
+    {
+      "scope": "boss",
+      "family": "敖顺",
+      "sourcePath": "BOSS/敖顺/不导出/敖顺",
+      "sourceUuids": {
+        "skeleton": "2baUFNjc1KN52DK2bljGK9",
+        "atlas": "61AKV2JVROe6/871OnKD1U",
+        "image": "e1+DrAjUpAQoMvDrAVVEHC"
+      },
+      "spineVersion": "3.8.99",
+      "width": 511,
+      "height": 443.96,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Birth",
+        "Die",
+        "Skill3",
+        "Skill4",
+        "Skill6",
+        "Skill7",
+        "Skill9",
+        "Skill9_2",
+        "Skill10",
+        "Skill12",
+        "Skill13",
+        "Skill15",
+        "Skill16_1",
+        "Skill16_2",
+        "Skill17",
+        "Skill19",
+        "Skill20",
+        "Skill21",
+        "Stand"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\ao-shun\\AoShun.json",
+        "atlas": "assets\\resources\\spine\\ao-shun\\AoShun.atlas",
+        "png": "assets\\resources\\spine\\ao-shun\\AoShun.png"
+      }
+    },
+    {
+      "scope": "boss",
+      "family": "虾兵",
+      "sourcePath": "BOSS/虾兵/不导出/虾兵",
+      "sourceUuids": {
+        "skeleton": "baUo6XJ3ZCrJWaVE6/rHPy",
+        "atlas": "16yLlio79PR4AH/IsJ+mP1",
+        "image": "53dj3UDGdEgasG6VK25WMe"
+      },
+      "spineVersion": "3.8.99",
+      "width": 267,
+      "height": 485.56,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Birth",
+        "Die",
+        "Run",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "boss",
+      "family": "蟹将",
+      "sourcePath": "BOSS/蟹将/不导出/蟹将",
+      "sourceUuids": {
+        "skeleton": "a2u7Ym0a1AKre903XgHGtk",
+        "atlas": "1fpflBDD5C/JHn1/YGjAIP",
+        "image": "2dFnbG3ItMx7nqDWN3WUCD"
+      },
+      "spineVersion": "3.8.99",
+      "width": 590,
+      "height": 492.13,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "boss",
+      "family": "雪人",
+      "sourcePath": "BOSS/雪人/不导出/雪人",
+      "sourceUuids": {
+        "skeleton": "92/KNVsmFFZrCffnqi+Y4o",
+        "atlas": "f2Gp9C0CdGfq23QKfni4nh",
+        "image": "7cPSVB94RN26PxtUUakwuZ"
+      },
+      "spineVersion": "3.8.99",
+      "width": 321,
+      "height": 283,
+      "animations": [
+        "Attack",
+        "Birth",
+        "Die",
+        "Jump",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "元芳",
+      "sourcePath": "英雄/元芳/不导出/元芳",
+      "sourceUuids": {
+        "skeleton": "faTmgYxUVGY78q/Zq811Xk",
+        "atlas": "9c70dDVE5JHoFTa+uCquuO",
+        "image": "93c7rsJcNKbZgVhSUfzP5q"
+      },
+      "spineVersion": "3.8.99",
+      "width": 494.92,
+      "height": 608.46,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "兰陵王",
+      "sourcePath": "英雄/兰陵王/不导出/兰陵王",
+      "sourceUuids": {
+        "skeleton": "56+rlaPkVOG7QmknWrll4U",
+        "atlas": "0ftGqiz/hO6rE/lTI/peLM",
+        "image": "64jQhedfFJ+J7XkWNOzW3v"
+      },
+      "spineVersion": "3.8.99",
+      "width": 599.37,
+      "height": 437.45,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "兰陵王_灵魂鼓手",
+      "sourcePath": "英雄/兰陵王_灵魂鼓手/不导出/兰陵王_灵魂鼓手",
+      "sourceUuids": {
+        "skeleton": "579mTe+nNEC4jPatDh/7gA",
+        "atlas": "84BvzD369FgbffK8fd1ovX",
+        "image": "534nXNiRFPkLdvHQa1doJq"
+      },
+      "spineVersion": "3.8.99",
+      "width": 511.03,
+      "height": 285.31,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win",
+        "Win2"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "关羽",
+      "sourcePath": "英雄/关羽/不导出/关羽",
+      "sourceUuids": {
+        "skeleton": "f0kaOI9N5IlqIp1RiGumoi",
+        "atlas": "94t+ODow9EUaLz33auyLoe",
+        "image": "d9HuAHdcRFM5JAUcVlTd8Q"
+      },
+      "spineVersion": "3.8.99",
+      "width": 640.99,
+      "height": 455.85,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_H",
+        "Attack2_SX",
+        "Attack2_X",
+        "Attack2_XX",
+        "Attack_X",
+        "Die",
+        "Run",
+        "Stand",
+        "Win",
+        "Win2"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\guan-yu\\GuanYu.json",
+        "atlas": "assets\\resources\\spine\\guan-yu\\GuanYu.atlas",
+        "png": "assets\\resources\\spine\\guan-yu\\GuanYu.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "关银屏",
+      "sourcePath": "英雄/关银屏/不导出/关银屏",
+      "sourceUuids": {
+        "skeleton": "200UuX/r9Pr4S60+paGd+g",
+        "atlas": "fdKllSHKdNUY9/8E2QEQCm",
+        "image": "9c3PY0b9VITrSUWlvnghRd"
+      },
+      "spineVersion": "3.8.99",
+      "width": 535.99,
+      "height": 426.17,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "典韦",
+      "sourcePath": "英雄/典韦/不导出/典韦",
+      "sourceUuids": {
+        "skeleton": "01jcgsdD5JbI2x05G+NtJx",
+        "atlas": "d0TUGaithM8K780SxYzvpx",
+        "image": "3eUOEBP3FLmIyXFmrBKy0F"
+      },
+      "spineVersion": "3.8.99",
+      "width": 647.76,
+      "height": 349,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "刘备",
+      "sourcePath": "英雄/刘备/不导出/刘备",
+      "sourceUuids": {
+        "skeleton": "9d8bWDOYZJ64++ns2jnzUT",
+        "atlas": "4dP7OELlZOE6XFF0zMy9JU",
+        "image": "f4RgfVLPdBf4AJwFxJvBto"
+      },
+      "spineVersion": "3.8.99",
+      "width": 600.79,
+      "height": 442,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\liu-bei\\LiuBei.json",
+        "atlas": "assets\\resources\\spine\\liu-bei\\LiuBei.atlas",
+        "png": "assets\\resources\\spine\\liu-bei\\LiuBei.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "刘备_末日猎手",
+      "sourcePath": "英雄/刘备_末日猎手/不导出/刘备_末日猎手",
+      "sourceUuids": {
+        "skeleton": "54OgOxVzVOK63ydFBf2NDJ",
+        "atlas": "77Mr+OQUNOQ5Stc7XMJpuy",
+        "image": "c32JPVoi1AqqJZSOOzwGcY"
+      },
+      "spineVersion": "3.8.99",
+      "width": 568,
+      "height": 417,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win",
+        "Win2"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "刘禅",
+      "sourcePath": "英雄/刘禅/不导出/刘禅",
+      "sourceUuids": {
+        "skeleton": "e4GVAn9bRMUKHg1eP437T9",
+        "atlas": "70OaUpnElGVJ6C+o1Bl66Z",
+        "image": "b1d6fbSU9H9YTzKQWIfOP3"
+      },
+      "spineVersion": "3.8.99",
+      "width": 507,
+      "height": 333,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "刘邦",
+      "sourcePath": "英雄/刘邦/不导出/刘邦",
+      "sourceUuids": {
+        "skeleton": "a99mo41sBKKa5KOChff6/5",
+        "atlas": "876E4oXMdJG4SNpLKBPsHp",
+        "image": "83xsb/8zdHbaiVrwpdqetV"
+      },
+      "spineVersion": "3.8.99",
+      "width": 930.87,
+      "height": 427.01,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "刘邦_商业大亨",
+      "sourcePath": "英雄/刘邦_商业大亨/不导出/刘邦_商业大亨",
+      "sourceUuids": {
+        "skeleton": "844CgvLYFDrIfyuyRf/cd4",
+        "atlas": "a0teLNbzJJJb/TbMgNiki3",
+        "image": "d4kgpaRdtDtJajdcr0gUWZ"
+      },
+      "spineVersion": "3.8.99",
+      "width": 611.39,
+      "height": 478.98,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "华佗",
+      "sourcePath": "英雄/华佗/不导出/华佗",
+      "sourceUuids": {
+        "skeleton": "9fCKhBpVFI1rHkAN0qygr8",
+        "atlas": "1aBAzHiJdGSJlK651rYgJ1",
+        "image": "53Ii6AVhhPooGQYLxzoXy1"
+      },
+      "spineVersion": "3.8.99",
+      "width": 612.47,
+      "height": 362.97,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Skill3",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\hua-tuo\\HuaTuo.json",
+        "atlas": "assets\\resources\\spine\\hua-tuo\\HuaTuo.atlas",
+        "png": "assets\\resources\\spine\\hua-tuo\\HuaTuo.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "华雄",
+      "sourcePath": "英雄/华雄/不导出/华雄",
+      "sourceUuids": {
+        "skeleton": "cfnbCmZpJANqakRhD1gwaL",
+        "atlas": "48q5a7bspKk4vCkO3q44HT",
+        "image": "ccdV8kjktIYbBsW0yJ5/Gn"
+      },
+      "spineVersion": "3.8.99",
+      "width": 599.4,
+      "height": 452.62,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "后羿",
+      "sourcePath": "英雄/后羿/不导出/后羿",
+      "sourceUuids": {
+        "skeleton": "6enxR17IZIyLXMixw74Ors",
+        "atlas": "c5zEs0OZhGvKk1G1Z2zy0L",
+        "image": "ddl1gAElhPcbjSSSBtW7Sl"
+      },
+      "spineVersion": "3.8.99",
+      "width": 483.24,
+      "height": 357.47,
+      "animations": [
+        "Attack",
+        "Birth",
+        "Dance",
+        "Die",
+        "Run",
+        "Skill1",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "后羿_黄金甲",
+      "sourcePath": "英雄/后羿_黄金甲/不导出/后羿_黄金甲",
+      "sourceUuids": {
+        "skeleton": "0fDMt/zXtF1KtPkkfMgMxE",
+        "atlas": "d1G9ti2JxISZq00SuQuy0i",
+        "image": "a2Wkf98mpHMLqRVc98No9k"
+      },
+      "spineVersion": "3.8.99",
+      "width": 589.06,
+      "height": 616.13,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "吕布",
+      "sourcePath": "英雄/吕布/不导出/吕布",
+      "sourceUuids": {
+        "skeleton": "f9ukXnRlBCcp2uRfDKb74m",
+        "atlas": "a1OP+UYaNMxrFv9ALxntAh",
+        "image": "50J/tCzbBGFKdoHORj5GNq"
+      },
+      "spineVersion": "3.8.99",
+      "width": 985.03,
+      "height": 791.39,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Weapon1",
+        "Weapon1_H",
+        "Weapon1_SX",
+        "Weapon1_X",
+        "Weapon1_XX",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\lu-bu\\LuBu.json",
+        "atlas": "assets\\resources\\spine\\lu-bu\\LuBu.atlas",
+        "png": "assets\\resources\\spine\\lu-bu\\LuBu.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "周仓",
+      "sourcePath": "英雄/周仓/不导出/周仓",
+      "sourceUuids": {
+        "skeleton": "24JFh4Mp5O5LKaah8j+2sC",
+        "atlas": "31WlvLAqdEmZTSLgkwzLJ0",
+        "image": "11HRXSPjJOOK6FGT1aLqKY"
+      },
+      "spineVersion": "3.8.99",
+      "width": 577.94,
+      "height": 374.98,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "周泰",
+      "sourcePath": "英雄/周泰/不导出/周泰",
+      "sourceUuids": {
+        "skeleton": "a5Ut7WgdRMr6sgyiutb/cx",
+        "atlas": "66cOX6R7dO5Ja9mVSjXQbv",
+        "image": "74wgwJEdRIPbPxsHTqpCkW"
+      },
+      "spineVersion": "3.8.99",
+      "width": 646.99,
+      "height": 452.67,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "周瑜",
+      "sourcePath": "英雄/周瑜/不导出/周瑜",
+      "sourceUuids": {
+        "skeleton": "34+fdYq+FOeL81KU7wT7Cv",
+        "atlas": "e1x+dotJxBOYX9RFLn6Q8T",
+        "image": "6bAO7Bq6BFTp578h8oBLMi"
+      },
+      "spineVersion": "3.8.99",
+      "width": 645.92,
+      "height": 485.01,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack3",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\zhou-yu\\ZhouYu.json",
+        "atlas": "assets\\resources\\spine\\zhou-yu\\ZhouYu.atlas",
+        "png": "assets\\resources\\spine\\zhou-yu\\ZhouYu.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "壮丁",
+      "sourcePath": "英雄/壮丁/不导出/壮丁",
+      "sourceUuids": {
+        "skeleton": "92B8IKngpG1J8XMzAgpobZ",
+        "atlas": "a5KSlMFWpEBrJLqp9lp0PT",
+        "image": "91NWqvg0BMtLEmQHOBby/Y"
+      },
+      "spineVersion": "3.8.99",
+      "width": 162.39,
+      "height": 62.66,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "夏侯惇",
+      "sourcePath": "英雄/夏侯惇/不导出/夏侯惇",
+      "sourceUuids": {
+        "skeleton": "4fxuOGLNpP4aMV1Z59uK30",
+        "atlas": "f5yAN8fa1AgY6krtq72TUw",
+        "image": "fad2psRAFMYKQXMpkFfnrS"
+      },
+      "spineVersion": "3.8.99",
+      "width": 710.99,
+      "height": 662.03,
+      "animations": [
+        "Attack",
+        "Attack_shang",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill",
+        "Skill1",
+        "Skill3",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "大乔",
+      "sourcePath": "英雄/大乔/不导出/大乔",
+      "sourceUuids": {
+        "skeleton": "b1nYk9zNlF+qkdaZoNJqQo",
+        "atlas": "3aDPlCdYJP0IO5l1h2/RXc",
+        "image": "6bpey/giVPGakT56q+Z3Wy"
+      },
+      "spineVersion": "3.8.99",
+      "width": 381.24,
+      "height": 493,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "太乙真人",
+      "sourcePath": "英雄/太乙真人/不导出/太乙真人",
+      "sourceUuids": {
+        "skeleton": "7fisiFdJBPAJ6wvOHOZRWW",
+        "atlas": "08k59xrddOkIEjAuZiVQhr",
+        "image": "0cnza3ZxNFQ5NkYqkQxFm/"
+      },
+      "spineVersion": "3.8.99",
+      "width": 800,
+      "height": 800,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "太史慈",
+      "sourcePath": "英雄/太史慈/不导出/太史慈",
+      "sourceUuids": {
+        "skeleton": "7doP4tQ6lKA7jHh7w792qX",
+        "atlas": "175hoWrIpGE4PvwfeQlWX3",
+        "image": "12GlE3VjRAepvSSseCn7F9"
+      },
+      "spineVersion": "3.8.99",
+      "width": 498.28,
+      "height": 463.66,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "妲己",
+      "sourcePath": "英雄/妲己/不导出/妲己",
+      "sourceUuids": {
+        "skeleton": "3fClE4ZNdJN4BTxga+KGGE",
+        "atlas": "1ffd5WvUtETIfHse9zs4Hl",
+        "image": "13cfEqImJIeJI2iRop8/cd"
+      },
+      "spineVersion": "3.8.99",
+      "width": 289.03,
+      "height": 347.27,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "姜子牙",
+      "sourcePath": "英雄/姜子牙/不导出/姜子牙",
+      "sourceUuids": {
+        "skeleton": "0bEa+g+pZHoLJAGkSNZLfI",
+        "atlas": "d5MZ5vIpdOkZwFZVxq1EcF",
+        "image": "d3b/vZ1uhM9L6/YmKMbQ6F"
+      },
+      "spineVersion": "3.8.99",
+      "width": 658.97,
+      "height": 510.91,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack3",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win",
+        "Win2"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "姜子牙_绝不空军",
+      "sourcePath": "英雄/姜子牙_绝不空军/不导出/姜子牙_绝不空军",
+      "sourceUuids": {
+        "skeleton": "37DNF4Aj9G+5yPMtoua6pd",
+        "atlas": "d5YcwucexPyrmEkmPlA00P",
+        "image": "66kMsnFAlI56ogFqWAgmDZ"
+      },
+      "spineVersion": "3.8.99",
+      "width": 1009.36,
+      "height": 645.86,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack3",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "孔融",
+      "sourcePath": "英雄/孔融/不导出/孔融",
+      "sourceUuids": {
+        "skeleton": "b3TnxF4odO2JBv+Htl5KMN",
+        "atlas": "bcARiEpehBoIua/C2Osxvf",
+        "image": "d4sLYyd61HcrK6trq/qqVG"
+      },
+      "spineVersion": "3.8.99",
+      "width": 284.7,
+      "height": 344.5,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "孙坚",
+      "sourcePath": "英雄/孙坚/不导出/孙坚",
+      "sourceUuids": {
+        "skeleton": "affDFNKulKaoR/hk13qULB",
+        "atlas": "9e7KTPSadGQ6TGXTK+T3DT",
+        "image": "e7LYtRxDJDEKumRnfLjqCm"
+      },
+      "spineVersion": "3.8.99",
+      "width": 749,
+      "height": 409.16,
+      "animations": [
+        "Attack",
+        "Attack_shang",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1_1",
+        "Skill1_2",
+        "Skill1_3",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "孙尚香",
+      "sourcePath": "英雄/孙尚香/不导出/孙尚香",
+      "sourceUuids": {
+        "skeleton": "caKSr6AjRKFok6tYCpzNhu",
+        "atlas": "f2Y4sPQEhDUa+EdKBJlZ5j",
+        "image": "f9tEzb6UZMJpAg7q23VD1L"
+      },
+      "spineVersion": "3.8.99",
+      "width": 296,
+      "height": 358.1,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\sun-shang-xiang\\SunShangXiang.json",
+        "atlas": "assets\\resources\\spine\\sun-shang-xiang\\SunShangXiang.atlas",
+        "png": "assets\\resources\\spine\\sun-shang-xiang\\SunShangXiang.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "孙权",
+      "sourcePath": "英雄/孙权/不导出/孙权",
+      "sourceUuids": {
+        "skeleton": "24UzPRweJIKZnFrirl8s4y",
+        "atlas": "28eowQZY5EbpmFngKJadzC",
+        "image": "43LSOca5dKAbwVafEo5IwJ"
+      },
+      "spineVersion": "3.8.99",
+      "width": 528.87,
+      "height": 463,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "孙策",
+      "sourcePath": "英雄/孙策/不导出/孙策",
+      "sourceUuids": {
+        "skeleton": "7ajAKlPTxEJKEW16Gd9lL5",
+        "atlas": "91GB7vkbFL45lVnx2evG0/",
+        "image": "e0w5/T7yZBtLTpaCBfPfGv"
+      },
+      "spineVersion": "3.8.99",
+      "width": 599.03,
+      "height": 489.01,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\sun-ce\\SunCe.json",
+        "atlas": "assets\\resources\\spine\\sun-ce\\SunCe.atlas",
+        "png": "assets\\resources\\spine\\sun-ce\\SunCe.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "孙膑",
+      "sourcePath": "英雄/孙膑/不导出/孙膑",
+      "sourceUuids": {
+        "skeleton": "86eL353f9Gv5pd7iS7iMZK",
+        "atlas": "96O1hiU7lGDq2KThUZFZ/N",
+        "image": "9cpE2BpjdGuq6oqXmqNTnx"
+      },
+      "spineVersion": "3.8.99",
+      "width": 375.01,
+      "height": 444.63,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "孟获",
+      "sourcePath": "英雄/孟获/不导出/孟获",
+      "sourceUuids": {
+        "skeleton": "09tmnCUDBOwIUQRDc1NqDp",
+        "atlas": "a1bGtRVfVHWKwIsC1bGlQw",
+        "image": "77FIQynb9DEYMQl+SO/nVQ"
+      },
+      "spineVersion": "3.8.99",
+      "width": 895.67,
+      "height": 438.73,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "孟获_冰球巨星",
+      "sourcePath": "英雄/孟获_冰球巨星/不导出/孟获_冰球巨星",
+      "sourceUuids": {
+        "skeleton": "76s3hdQxZGJqxPsetI7xga",
+        "atlas": "20oI5QtLpAa57R6tFlA9uG",
+        "image": "2c2qBBOxpGrIJ9w6Ps9kqP"
+      },
+      "spineVersion": "3.8.99",
+      "width": 703.54,
+      "height": 348.27,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "小乔",
+      "sourcePath": "英雄/小乔/不导出/小乔",
+      "sourceUuids": {
+        "skeleton": "5b/TEKZoJK1KQ3fLCa/6Hv",
+        "atlas": "91XU7od5dOSYnekpR6NpQi",
+        "image": "adZOsiDglE9reA/1PSz71R"
+      },
+      "spineVersion": "3.8.99",
+      "width": 336.07,
+      "height": 285,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "展昭",
+      "sourcePath": "英雄/展昭/不导出/展昭",
+      "sourceUuids": {
+        "skeleton": "10HOt8ykBFgqPucVeomcfD",
+        "atlas": "05mTJU8oxJOoHwPTdRKffR",
+        "image": "98PoV/sVxJ+rp5IAF8TXco"
+      },
+      "spineVersion": "3.8.99",
+      "width": 322,
+      "height": 335,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "屠夫",
+      "sourcePath": "英雄/屠夫/不导出/屠夫",
+      "sourceUuids": {
+        "skeleton": "26M9RgiOJGPJek0aWcZ1uc",
+        "atlas": "45g+40U55AvLfT6kt2Dqiy",
+        "image": "f6IVyDvQxCaovxAaIeW6lk"
+      },
+      "spineVersion": "3.8.99",
+      "width": 419.69,
+      "height": 368.22,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack",
+        "XinRun",
+        "XinStand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "庄周",
+      "sourcePath": "英雄/庄周/不导出/庄周",
+      "sourceUuids": {
+        "skeleton": "0ediZ3qL1P3KK5buRCrTh0",
+        "atlas": "cbecPJC1BCa69chHwb5bMG",
+        "image": "ecBCqpRplLRZpnYKjFSHzg"
+      },
+      "spineVersion": "3.8.99",
+      "width": 414.55,
+      "height": 324.64,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_H",
+        "Attack2_SX",
+        "Attack2_X",
+        "Attack2_XX",
+        "Attack_X",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "庞统",
+      "sourcePath": "英雄/庞统/不导出/庞统",
+      "sourceUuids": {
+        "skeleton": "ebgjxzE2VGB7IoksoMeX8b",
+        "atlas": "86AUp6J4lIaqU7h56eX4lO",
+        "image": "135dQ8npVP14oHMXIdY3bM"
+      },
+      "spineVersion": "3.8.99",
+      "width": 431.45,
+      "height": 485.81,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Die2",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "廉颇",
+      "sourcePath": "英雄/廉颇/不导出/廉颇",
+      "sourceUuids": {
+        "skeleton": "a7VBLWeHNBDYY83+9JF/zj",
+        "atlas": "56B8H2tuJHVKRNe4f8G8Nu",
+        "image": "daRcIT8lJG+65qasgSGWYO"
+      },
+      "spineVersion": "3.8.99",
+      "width": 458.99,
+      "height": 327,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "廉颇_职场精英",
+      "sourcePath": "英雄/廉颇_职场精英/不导出/廉颇_职场精英",
+      "sourceUuids": {
+        "skeleton": "907CRiRINH9IksST2XRkBQ",
+        "atlas": "2cw9hPodVCB67+k4BdaVgC",
+        "image": "76AXlTsexC97L+POt1uFZb"
+      },
+      "spineVersion": "3.8.99",
+      "width": 1057.87,
+      "height": 353,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win",
+        "Win2"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "张宝",
+      "sourcePath": "英雄/张宝/不导出/张宝",
+      "sourceUuids": {
+        "skeleton": "baqbbLlFdBN6BS9B/boOiB",
+        "atlas": "27/Q5s5NlO+rNr1ME3T/3k",
+        "image": "83GCxc2P9HHasEFNXLsxE6"
+      },
+      "spineVersion": "3.8.99",
+      "width": 356.39,
+      "height": 377.4,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "张昭",
+      "sourcePath": "英雄/张昭/不导出/张昭",
+      "sourceUuids": {
+        "skeleton": "80nMppP0FHW4yNlrOKP10D",
+        "atlas": "38L4HpwttCWZUgj4ty+3Gn",
+        "image": "b5qbdVgENIjbwzxaofN96Q"
+      },
+      "spineVersion": "3.8.99",
+      "width": 347.79,
+      "height": 458.85,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "张梁",
+      "sourcePath": "英雄/张梁/不导出/张梁",
+      "sourceUuids": {
+        "skeleton": "30zeDhuz9DfZDsYE8El2QR",
+        "atlas": "8akvTh+vFBd5+BDX+TAZMA",
+        "image": "84Pt1L1bJE8qBKqqLpB6iJ"
+      },
+      "spineVersion": "3.8.99",
+      "width": 339,
+      "height": 359.45,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "张良",
+      "sourcePath": "英雄/张良/不导出/张良",
+      "sourceUuids": {
+        "skeleton": "15v3Tl6gxJm4Nmw+vmWe5o",
+        "atlas": "c5NzOTsWhB9JxoyvM7hoJn",
+        "image": "b3bjrPSOJH0ZlOUirAf57l"
+      },
+      "spineVersion": "3.8.99",
+      "width": 332.46,
+      "height": 346.24,
+      "animations": [
+        "Attack",
+        "Attack_2",
+        "Attack_3",
+        "Attack_Z",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "张角",
+      "sourcePath": "英雄/张角/不导出/张角",
+      "sourceUuids": {
+        "skeleton": "61wsOF7TtOooKxZPCKStP7",
+        "atlas": "1aBdHnGKBG4K4gxihcgnMd",
+        "image": "8cCnU0FeRPm5xPm0agRmC8"
+      },
+      "spineVersion": "3.8.99",
+      "width": 640.73,
+      "height": 548.59,
+      "animations": [
+        "Attack",
+        "Attack_1",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "张角_悠闲夏日",
+      "sourcePath": "英雄/张角_悠闲夏日/不导出/张角_悠闲夏日",
+      "sourceUuids": {
+        "skeleton": "4akjpJwKFHNr7bc1oE7Wi4",
+        "atlas": "be4RwZkgZCgYCqA2LVXxmF",
+        "image": "16tXo3zsNOt7rOAQ241H4p"
+      },
+      "spineVersion": "3.8.99",
+      "width": 536.53,
+      "height": 513,
+      "animations": [
+        "Attack",
+        "Attack_1",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "张飞",
+      "sourcePath": "英雄/张飞/不导出/张飞",
+      "sourceUuids": {
+        "skeleton": "f53/6Qv5FOCY3xLEhOlzAx",
+        "atlas": "a1pYRr5/tM+YjQSl0qgA2b",
+        "image": "8f9fHie7FGDao1Tfk1+7YK"
+      },
+      "spineVersion": "3.8.99",
+      "width": 573,
+      "height": 521,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\zhang-fei\\ZhangFei.json",
+        "atlas": "assets\\resources\\spine\\zhang-fei\\ZhangFei.atlas",
+        "png": "assets\\resources\\spine\\zhang-fei\\ZhangFei.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "张飞_五虎将",
+      "sourcePath": "英雄/张飞_五虎将/不导出/张飞_五虎将",
+      "sourceUuids": {
+        "skeleton": "802hQq5b1GcoGCJNtpBppB",
+        "atlas": "27U0QBdG5J35eF+QRzAX5J",
+        "image": "d1e2MCQxJORZbIaHzmivuH"
+      },
+      "spineVersion": "3.8.99",
+      "width": 688.33,
+      "height": 533.98,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "敖丙",
+      "sourcePath": "英雄/敖丙/不导出/敖丙",
+      "sourceUuids": {
+        "skeleton": "aauz7wGhFHX4ajdsaaXENV",
+        "atlas": "cdqTbhjK5BE4V4VrSbmyvy",
+        "image": "31MEuwgwNIZ68KsRrWyfOH"
+      },
+      "spineVersion": "3.8.99",
+      "width": 412.85,
+      "height": 391.62,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win",
+        "Win3"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "敖丙_龙",
+      "sourcePath": "英雄/敖丙_龙/不导出/敖丙_龙",
+      "sourceUuids": {
+        "skeleton": "ebZepItoJMeaavC0Q9Fpqc",
+        "atlas": "58Pvs6uqFJcYB7zM+4kJ6p",
+        "image": "e6MafZwbVDMZ6c8Ai9bxBK"
+      },
+      "spineVersion": "3.8.99",
+      "width": 377.75,
+      "height": 421.82,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "文丑",
+      "sourcePath": "英雄/文丑/不导出/文丑",
+      "sourceUuids": {
+        "skeleton": "ef8FUsAUBA1Ly12FGoJAw8",
+        "atlas": "0aRwYANohM06wSkRO1IHrV",
+        "image": "47puN1nVBBwrTrO9jrihr3"
+      },
+      "spineVersion": "3.8.99",
+      "width": 700.97,
+      "height": 405.46,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "无中生有",
+      "sourcePath": "英雄/无中生有/不导出/无中生有",
+      "sourceUuids": {
+        "skeleton": "d3Q3lR3zRCeqbd4D99m14C",
+        "atlas": "d2TgSHn19Gkqo2uznEi8e6",
+        "image": "40TgFxTetMD6rY4YAGyYAt"
+      },
+      "spineVersion": "3.8.99",
+      "width": 2004,
+      "height": 3528,
+      "animations": [
+        "Fail",
+        "Stand",
+        "Succ"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "曹操",
+      "sourcePath": "英雄/曹操/不导出/曹操",
+      "sourceUuids": {
+        "skeleton": "92FNCUgzVLvYGjUta8N5wg",
+        "atlas": "e2fsOXMxVLgIkNA+CG5FBe",
+        "image": "007LKyakZH4JbyCGjOm4ni"
+      },
+      "spineVersion": "3.8.99",
+      "width": 708.03,
+      "height": 502,
+      "animations": [
+        "Attack",
+        "Attack_shang",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\cao-cao\\CaoCao.json",
+        "atlas": "assets\\resources\\spine\\cao-cao\\CaoCao.atlas",
+        "png": "assets\\resources\\spine\\cao-cao\\CaoCao.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "李师师",
+      "sourcePath": "英雄/李师师/不导出/李师师",
+      "sourceUuids": {
+        "skeleton": "166enXISxGEI9IDYvdJh6B",
+        "atlas": "133huhCsFEuZ5rD5tKU1mp",
+        "image": "49Z7IIIudNlaAtF0Mtj8ps"
+      },
+      "spineVersion": "3.8.99",
+      "width": 354.99,
+      "height": 401,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "李广",
+      "sourcePath": "英雄/李广/不导出/李广",
+      "sourceUuids": {
+        "skeleton": "95P7cD0OFOK6KPe0Nm6lbh",
+        "atlas": "9cSKd0SANC2p/oqLf0CNok",
+        "image": "d2+bVpiK1Ezo51Xf0I4kmz"
+      },
+      "spineVersion": "3.8.99",
+      "width": 596,
+      "height": 415,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "李白",
+      "sourcePath": "英雄/李白/不导出/李白",
+      "sourceUuids": {
+        "skeleton": "2aKsM0hYFDm70KIiUhIchi",
+        "atlas": "f7GVFWRJVFAaRAk7jgRrXy",
+        "image": "52qOedd5lBP5H0MJkjmE77"
+      },
+      "spineVersion": "3.8.99",
+      "width": 303.8,
+      "height": 329.02,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "武则天",
+      "sourcePath": "英雄/武则天/不导出/武则天",
+      "sourceUuids": {
+        "skeleton": "a5ce+KVRtF1631+s290r+/",
+        "atlas": "98CbChh1BL/r3k+2Ccaiea",
+        "image": "f74sJYCIhAI4Qd129qoJ4J"
+      },
+      "spineVersion": "3.8.99",
+      "width": 636.42,
+      "height": 524.66,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "武则天_玫瑰夫人",
+      "sourcePath": "英雄/武则天_玫瑰夫人/不导出/武则天_玫瑰夫人",
+      "sourceUuids": {
+        "skeleton": "24wIhEV9dOibBrg5O3AY/0",
+        "atlas": "5aoV7wZmVI2aoUYs/KmyJI",
+        "image": "48fNJ6yNNCkav5Y5PDW5Fh"
+      },
+      "spineVersion": "3.8.99",
+      "width": 555.59,
+      "height": 509.31,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "江湖术士",
+      "sourcePath": "英雄/江湖术士/不导出/江湖术士",
+      "sourceUuids": {
+        "skeleton": "24b2A/SfxCOLzg5sOJciRt",
+        "atlas": "efQ9XXuzRDO551kTp2r5Dw",
+        "image": "72nqBb9/FNVqb346HK+X3v"
+      },
+      "spineVersion": "3.8.99",
+      "width": 387.94,
+      "height": 498.71,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "沈万三",
+      "sourcePath": "英雄/沈万三/不导出/沈万三",
+      "sourceUuids": {
+        "skeleton": "8bzlzQ5ZBADrMyJE2/+dF2",
+        "atlas": "1bxCRbG19KE7Hmax+vbsvv",
+        "image": "5dxUlkT+9JyL8ly9B4aPcU"
+      },
+      "spineVersion": "3.8.99",
+      "width": 486,
+      "height": 418,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "MineWalk",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "沈括",
+      "sourcePath": "英雄/沈括/不导出/沈括",
+      "sourceUuids": {
+        "skeleton": "55h7IpnzdKp7RqhbTX1glc",
+        "atlas": "5bTc6Nrh5F5o9g0u+MTtAD",
+        "image": "0bHfxE3QVGaL/KUeDGqLNv"
+      },
+      "spineVersion": "3.8.99",
+      "width": 378,
+      "height": 329.55,
+      "animations": [
+        "Attack",
+        "Attack_1",
+        "Attack_2",
+        "Attack_3",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "狄仁杰",
+      "sourcePath": "英雄/狄仁杰/不导出/狄仁杰",
+      "sourceUuids": {
+        "skeleton": "96xcBcrupBGIKuerqPj1yX",
+        "atlas": "d2J+mpD9hJg7wCMQNbTumV",
+        "image": "1cvuRN0QBO8590xvxTEWye"
+      },
+      "spineVersion": "3.8.99",
+      "width": 312.27,
+      "height": 383.6,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "王昭君",
+      "sourcePath": "英雄/王昭君/不导出/王昭君",
+      "sourceUuids": {
+        "skeleton": "e7NsCjQhJKopWiKfB5GFAB",
+        "atlas": "e2kIgZO1FG5KLgKDPx0/ct",
+        "image": "dfDdTTxolJWrBasWtRX9C7"
+      },
+      "spineVersion": "3.8.99",
+      "width": 336,
+      "height": 335.19,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "瑶姬",
+      "sourcePath": "英雄/瑶姬/不导出/瑶姬",
+      "sourceUuids": {
+        "skeleton": "6fGvAYv0lJeYtamsj6UshH",
+        "atlas": "6cdQC37u1BEbqOTneZsjd5",
+        "image": "72M1BX6g5EzZN7JAr3EDjK"
+      },
+      "spineVersion": "3.8.99",
+      "width": 349.05,
+      "height": 330,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win",
+        "Win2"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "甄洛",
+      "sourcePath": "英雄/甄洛/不导出/甄洛",
+      "sourceUuids": {
+        "skeleton": "0cIKJ5gmFKn4p9tEvV+4oH",
+        "atlas": "a86vuWNOVKFrC9xGulTAbw",
+        "image": "96SFfaKNNKhIvqSCDuOUy2"
+      },
+      "spineVersion": "3.8.99",
+      "width": 556.28,
+      "height": 432,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "甄洛_洛水仙踪",
+      "sourcePath": "英雄/甄洛_洛水仙踪/不导出/甄洛_洛水仙踪",
+      "sourceUuids": {
+        "skeleton": "821q65TkxL0rC1n/mHKnSd",
+        "atlas": "13kqXivX9IAJ/v6McyRFwf",
+        "image": "6eSXLDs1ZC354uVfmuil74"
+      },
+      "spineVersion": "3.8.99",
+      "width": 378,
+      "height": 445.58,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "程咬金",
+      "sourcePath": "英雄/程咬金/不导出/程咬金",
+      "sourceUuids": {
+        "skeleton": "1bduxs2b5Cr4/jIZc8jas8",
+        "atlas": "66TjtBbyJHm41PQQR21JKq",
+        "image": "59/zUc1NVJk76y7L/IxbGx"
+      },
+      "spineVersion": "3.8.99",
+      "width": 868.56,
+      "height": 743.97,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "芈月",
+      "sourcePath": "英雄/芈月/不导出/芈月",
+      "sourceUuids": {
+        "skeleton": "7b9GYW5bNDbpEnY6JOE1NI",
+        "atlas": "c1mdl7ZzJPfqMdPLD7EKjJ",
+        "image": "8b5F15m5NL962pCOjk5DOv"
+      },
+      "spineVersion": "3.8.99",
+      "width": 462.62,
+      "height": 599.07,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "花木兰",
+      "sourcePath": "英雄/花木兰/不导出/花木兰",
+      "sourceUuids": {
+        "skeleton": "4avVGbUWxMiZ3oOYWKwpn2",
+        "atlas": "67G96+r7RHHIeV0t76Fkkj",
+        "image": "a0lC+ROJxKTLvLK0N8Z0Bh"
+      },
+      "spineVersion": "3.8.99",
+      "width": 538,
+      "height": 411.34,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_X",
+        "Attack3",
+        "Attack_X",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "荆轲",
+      "sourcePath": "英雄/荆轲/不导出/荆轲",
+      "sourceUuids": {
+        "skeleton": "e64AsOaqZJdrKOJCDJSMzs",
+        "atlas": "ea3pZvucNGK6PQ2kgniGed",
+        "image": "a7jp2NALNByrk+K/3h0R4P"
+      },
+      "spineVersion": "3.8.99",
+      "width": 696.63,
+      "height": 620.76,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_H",
+        "Attack2_SX",
+        "Attack2_X",
+        "Attack2_XX",
+        "Attack_H",
+        "Attack_SX",
+        "Attack_X",
+        "Attack_XX",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "董卓",
+      "sourcePath": "英雄/董卓/不导出/董卓",
+      "sourceUuids": {
+        "skeleton": "ca2FTLUVhId6VienDz34Gh",
+        "atlas": "54iqehmWhOrYkTiacACZEN",
+        "image": "66vVJ43ZRKMrn/nQHduPJi"
+      },
+      "spineVersion": "3.8.99",
+      "width": 676,
+      "height": 547,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "蒋琬",
+      "sourcePath": "英雄/蒋琬/不导出/蒋琬",
+      "sourceUuids": {
+        "skeleton": "f9a7eZtVRPl5igdmHuyM0R",
+        "atlas": "a5yQFq7kBM04fCeEwrvzyU",
+        "image": "a6RRu40EZH/JmBUgZnJ5eN"
+      },
+      "spineVersion": "3.8.99",
+      "width": 452.47,
+      "height": 487.68,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Skill3",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "蔡文姬",
+      "sourcePath": "英雄/蔡文姬/不导出/蔡文姬",
+      "sourceUuids": {
+        "skeleton": "07YbD6DpZHRJczrwgSZTmC",
+        "atlas": "a5qGEySXBIx6i127i8dLOj",
+        "image": "72hh9xYwhKGZC0VA3VAC41"
+      },
+      "spineVersion": "3.8.99",
+      "width": 424.31,
+      "height": 371.35,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "虞姬",
+      "sourcePath": "英雄/虞姬/不导出/虞姬",
+      "sourceUuids": {
+        "skeleton": "22LOlxL9tJGZUE+ImXj6Rc",
+        "atlas": "beqxKs5m9Lw50kEgB2O2gd",
+        "image": "b204mWbxhD5pNyi3Y0p18S"
+      },
+      "spineVersion": "3.8.99",
+      "width": 432.48,
+      "height": 312.52,
+      "animations": [
+        "Attack",
+        "Attack_H",
+        "Attack_SX",
+        "Attack_X",
+        "Attack_XX",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "虞姬_天启审判",
+      "sourcePath": "英雄/虞姬_天启审判/不导出/虞姬_天启审判",
+      "sourceUuids": {
+        "skeleton": "8auAqG86xIAqasOyRAd3LQ",
+        "atlas": "16MSt88f5KiZsj3CT5XGJw",
+        "image": "182Y0JQZZEhLmwa+i+Szib"
+      },
+      "spineVersion": "3.8.99",
+      "width": 465.8,
+      "height": 337.11,
+      "animations": [
+        "Attack",
+        "Attack_H",
+        "Attack_SX",
+        "Attack_X",
+        "Attack_XX",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "袁绍",
+      "sourcePath": "英雄/袁绍/不导出/袁绍",
+      "sourceUuids": {
+        "skeleton": "4c07mtlvdCComJPxC9U48n",
+        "atlas": "a3yV5uNV5HiberCEOOAkO4",
+        "image": "80FD1zbvBIgbGqx4JLjcjc"
+      },
+      "spineVersion": "3.8.99",
+      "width": 757,
+      "height": 434,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "袁绍_漠北镖客",
+      "sourcePath": "英雄/袁绍_漠北镖客/不导出/袁绍_漠北镖客",
+      "sourceUuids": {
+        "skeleton": "abAqjDMY9Hm4pWiXbLPVd1",
+        "atlas": "0aUsRacDdKW5gD24Fi8k3w",
+        "image": "c2/KeSUVZGl6xqj6fQSeIl"
+      },
+      "spineVersion": "3.8.99",
+      "width": 711.58,
+      "height": 497.72,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "许褚",
+      "sourcePath": "英雄/许褚/不导出/许褚",
+      "sourceUuids": {
+        "skeleton": "23pixvbelJCqdLuzw5P8Mi",
+        "atlas": "af37WlMTtP4Lnb7hj4ZZiL",
+        "image": "f6ICwB265Lya8Q/sRhZU58"
+      },
+      "spineVersion": "3.8.99",
+      "width": 460.13,
+      "height": 467.03,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill2",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "诸葛亮",
+      "sourcePath": "英雄/诸葛亮/不导出/诸葛亮",
+      "sourceUuids": {
+        "skeleton": "055ZfLquNL/4fZ8VJi5BQH",
+        "atlas": "80t1K4sR5MvLXLjdZMhbki",
+        "image": "e5TGFyDS9MspmfwvMb6oHn"
+      },
+      "spineVersion": "3.8.99",
+      "width": 377.99,
+      "height": 482.58,
+      "animations": [
+        "Attack",
+        "Attack_1",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\zhuge-liang\\ZhugeLiang.json",
+        "atlas": "assets\\resources\\spine\\zhuge-liang\\ZhugeLiang.atlas",
+        "png": "assets\\resources\\spine\\zhuge-liang\\ZhugeLiang.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "豪猪_冰球巨星",
+      "sourcePath": "英雄/豪猪_冰球巨星/不导出/豪猪_冰球巨星",
+      "sourceUuids": {
+        "skeleton": "a1jWPE15pHlZxVLITMmqn/",
+        "atlas": "41/UimtipPf6klTYweQ0RT",
+        "image": "c3vr967l5DD4Sk3Rbtnca8"
+      },
+      "spineVersion": "3.8.99",
+      "width": 316,
+      "height": 189.19,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "貂蝉",
+      "sourcePath": "英雄/貂蝉/不导出/貂蝉",
+      "sourceUuids": {
+        "skeleton": "6f+pQbx9FPoKVpz19dbkGp",
+        "atlas": "f2d1nR8ihB7Je1+HKYAlAS",
+        "image": "7byQ1c21ZHLrn/1lH54Y/v"
+      },
+      "spineVersion": "3.8.99",
+      "width": 390.57,
+      "height": 421.62,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\diao-chan\\DiaoChan.json",
+        "atlas": "assets\\resources\\spine\\diao-chan\\DiaoChan.atlas",
+        "png": "assets\\resources\\spine\\diao-chan\\DiaoChan.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "貂蝉_梦幻歌姬",
+      "sourcePath": "英雄/貂蝉_梦幻歌姬/不导出/貂蝉_梦幻歌姬",
+      "sourceUuids": {
+        "skeleton": "8d0s84CXxFn4Pl1ipPyjrE",
+        "atlas": "e4jfMRM3dLYIVm/KPOXUv1",
+        "image": "fa2xfq6mRBtKzpdpk6lYW4"
+      },
+      "spineVersion": "3.8.99",
+      "width": 326,
+      "height": 381.9,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "赵云",
+      "sourcePath": "英雄/赵云/不导出/赵云",
+      "sourceUuids": {
+        "skeleton": "70mjnfbyVL3rwrQkoNB6xR",
+        "atlas": "b5wjami4xM6JbyD5pgrBR0",
+        "image": "af6Be/qvBLHoTKO8fleEmf"
+      },
+      "spineVersion": "3.8.99",
+      "width": 964.59,
+      "height": 591,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_H",
+        "Attack2_SX",
+        "Attack2_X",
+        "Attack2_XX",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": {
+        "json": "assets\\resources\\spine\\zhao-yun\\ZhaoYun.json",
+        "atlas": "assets\\resources\\spine\\zhao-yun\\ZhaoYun.atlas",
+        "png": "assets\\resources\\spine\\zhao-yun\\ZhaoYun.png"
+      }
+    },
+    {
+      "scope": "hero",
+      "family": "赵云_分身",
+      "sourcePath": "英雄/赵云_分身/不导出/赵云_分身",
+      "sourceUuids": {
+        "skeleton": "87HzVRUXtEYJceCl820Jny",
+        "atlas": "4ftNBvWnpADJHKygQKUk8D",
+        "image": "53/pMv9aJFlobm8KoEzcgV"
+      },
+      "spineVersion": "3.8.99",
+      "width": 722.99,
+      "height": 470,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_H",
+        "Attack2_SX",
+        "Attack2_X",
+        "Attack2_XX",
+        "Attack_X",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "赵云_双生星曜",
+      "sourcePath": "英雄/赵云_双生星曜/不导出/赵云_双生星曜",
+      "sourceUuids": {
+        "skeleton": "b42e2TLrtGKLQua05JgnM7",
+        "atlas": "5aC3HdOYJCwaPbA3L0yXfp",
+        "image": "343+vplYZGrIf8LzmHerPH"
+      },
+      "spineVersion": "3.8.99",
+      "width": 1032.25,
+      "height": 849.83,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_H",
+        "Attack2_SX",
+        "Attack2_X",
+        "Attack2_XX",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win",
+        "Win2"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "赵云_双生星曜_分身",
+      "sourcePath": "英雄/赵云_双生星曜_分身/不导出/赵云_双生星曜_分身",
+      "sourceUuids": {
+        "skeleton": "34iGC3IMBA8ba4fsm2h0A5",
+        "atlas": "f0Cp/q8/5AQIoP2aZS7ss4",
+        "image": "80t8hK28RB06clPp32vJfP"
+      },
+      "spineVersion": "3.8.99",
+      "width": 721.32,
+      "height": 524,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack2_H",
+        "Attack2_SX",
+        "Attack2_X",
+        "Attack2_XX",
+        "Attack_X",
+        "Die",
+        "Run",
+        "Stand"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "赵飞燕",
+      "sourcePath": "英雄/赵飞燕/不导出/赵飞燕",
+      "sourceUuids": {
+        "skeleton": "26A0DptBJPgInKpZLJtp5G",
+        "atlas": "11HXGMMI5OR6fqoFqhy9kA",
+        "image": "c99KEmmCBISLfE+QDGFABx"
+      },
+      "spineVersion": "3.8.99",
+      "width": 308.81,
+      "height": 314.12,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "赵飞燕_寂灭之影",
+      "sourcePath": "英雄/赵飞燕_寂灭之影/不导出/赵飞燕_寂灭之影",
+      "sourceUuids": {
+        "skeleton": "2ayIm5b01A2bOL6ecUZJxy",
+        "atlas": "b4TRPZ3UZPToOOlVgObRKx",
+        "image": "1furztM21NFJa6AjHD0vif"
+      },
+      "spineVersion": "3.8.99",
+      "width": 342.98,
+      "height": 348.46,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "轲姐",
+      "sourcePath": "英雄/轲姐/不导出/轲姐",
+      "sourceUuids": {
+        "skeleton": "3evafSfRtPKb8e0E/AaBZw",
+        "atlas": "caSa7ekvpBaJfWkOz/07Ga",
+        "image": "36bGFgojhDTIZMIQpEqTwn"
+      },
+      "spineVersion": "3.8.99",
+      "width": 2880,
+      "height": 6720,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "郭嘉",
+      "sourcePath": "英雄/郭嘉/不导出/郭嘉",
+      "sourceUuids": {
+        "skeleton": "99itPBkqxFs7wn9vwY366t",
+        "atlas": "f7hFPbotlOU7dbd+7M4CJz",
+        "image": "42xTO8PFFIMbZxStqla9hG"
+      },
+      "spineVersion": "3.8.99",
+      "width": 448,
+      "height": 421.99,
+      "animations": [
+        "Attack",
+        "BombAttack",
+        "Die",
+        "MineAttack",
+        "MineRun",
+        "MineStand",
+        "Pose",
+        "Run",
+        "Skill1",
+        "Skill1_1",
+        "Skill1_2",
+        "Skill1_3",
+        "Skill2",
+        "Skill3",
+        "Stand",
+        "WindAttack"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "钟无艳",
+      "sourcePath": "英雄/钟无艳/不导出/钟无艳",
+      "sourceUuids": {
+        "skeleton": "cbAj3r/EZELLAkVhPm5Aih",
+        "atlas": "e1PdNVU21KMbIlFU7AzmEY",
+        "image": "1ehB9TyZdCP51iZYSLj05a"
+      },
+      "spineVersion": "3.8.99",
+      "width": 514.4,
+      "height": 422.66,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "钟无艳_暴走甜心",
+      "sourcePath": "英雄/钟无艳_暴走甜心/不导出/钟无艳_暴走甜心",
+      "sourceUuids": {
+        "skeleton": "11R9MLwOlKm6nBT6/29oPZ",
+        "atlas": "3fPlTmyuFLM6v/gMG/YPVi",
+        "image": "56pUjqbGBJbIr4CF/1SQxf"
+      },
+      "spineVersion": "3.8.99",
+      "width": 866.01,
+      "height": 777.55,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "韩信",
+      "sourcePath": "英雄/韩信/不导出/韩信",
+      "sourceUuids": {
+        "skeleton": "07xs5k5/BBr4ezUg67TfzZ",
+        "atlas": "ec98bHEwFKNpkkCkIOa+bI",
+        "image": "4fqI4DVw1CIbKiXHPRrXxH"
+      },
+      "spineVersion": "3.8.99",
+      "width": 367.94,
+      "height": 429.67,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Jump",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "马云禄",
+      "sourcePath": "英雄/马云禄/不导出/马云禄",
+      "sourceUuids": {
+        "skeleton": "53iOGBe3hCiLD1hZjPkOQe",
+        "atlas": "d2OfPbHgRLK7KipGcfEk0B",
+        "image": "bfZUOioQRBLbpEkmLtLqFp"
+      },
+      "spineVersion": "3.8.99",
+      "width": 535.99,
+      "height": 426.17,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "马可波罗",
+      "sourcePath": "英雄/马可波罗/不导出/马可波罗",
+      "sourceUuids": {
+        "skeleton": "5cqoazfoFHGLSN0gzvOZ55",
+        "atlas": "12y7g7d1dGkb+SkbfKtx+q",
+        "image": "d8+QLPlKJFbpkVocLb35Au"
+      },
+      "spineVersion": "3.8.99",
+      "width": 432.44,
+      "height": 359.67,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "马可波罗_赛博流光",
+      "sourcePath": "英雄/马可波罗_赛博流光/不导出/马可波罗_赛博流光",
+      "sourceUuids": {
+        "skeleton": "42QpJ7wiNOmr8lnz6jFApK",
+        "atlas": "7biOQ5Gz5CHouzbxh68GvH",
+        "image": "94kPoJRwhOGoak8yU5VXVw"
+      },
+      "spineVersion": "3.8.99",
+      "width": 460.01,
+      "height": 389.77,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "马谡",
+      "sourcePath": "英雄/马谡/不导出/马谡",
+      "sourceUuids": {
+        "skeleton": "39/Z20hEFKhqeeWm9fDSAa",
+        "atlas": "63VmG6awVOlKhvKnSJ1tv2",
+        "image": "07gHxxS0dNaKWSDn5Nun9E"
+      },
+      "spineVersion": "3.8.99",
+      "width": 395.51,
+      "height": 307.98,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "马超",
+      "sourcePath": "英雄/马超/不导出/马超",
+      "sourceUuids": {
+        "skeleton": "a2Ltxk3vlJrZZPe8TuZpyK",
+        "atlas": "82DHQBT0NBRJBzLYty4o57",
+        "image": "0d6V2UzXVPMo+bt6i1lCgy"
+      },
+      "spineVersion": "3.8.99",
+      "width": 560.66,
+      "height": 548.46,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "马超_高达",
+      "sourcePath": "英雄/马超_高达/不导出/马超_高达",
+      "sourceUuids": {
+        "skeleton": "d1Tevqc+xD+Ik/dmaq05hR",
+        "atlas": "4eAsssHEZLQLUU6UE46Bij",
+        "image": "f6XNRr0zJNw6NOTg4ZAjB0"
+      },
+      "spineVersion": "3.8.99",
+      "width": 599.48,
+      "height": 512.49,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "鲁班",
+      "sourcePath": "英雄/鲁班/不导出/鲁班",
+      "sourceUuids": {
+        "skeleton": "3eiLH7e39J26iabZO2gnH7",
+        "atlas": "84V8f6u0lNC4TLKNxhmh6+",
+        "image": "0ebv0ojGhIgZn9dHSupVft"
+      },
+      "spineVersion": "3.8.99",
+      "width": 438.23,
+      "height": 425,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "鲁班_狂热键盘",
+      "sourcePath": "英雄/鲁班_狂热键盘/不导出/鲁班_狂热键盘",
+      "sourceUuids": {
+        "skeleton": "13Yja4LdlJqasSbf2Zyph9",
+        "atlas": "ecGHjnrMdLEY8c8xW9Rbdo",
+        "image": "55F2OM7d5EDJXUMnroGoPk"
+      },
+      "spineVersion": "3.8.99",
+      "width": 511.51,
+      "height": 401.79,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "黄忠",
+      "sourcePath": "英雄/黄忠/不导出/黄忠",
+      "sourceUuids": {
+        "skeleton": "39kx9+/b5MYoNf2GtN9W6H",
+        "atlas": "43h6eSFLxD+oGAtgOpvtyg",
+        "image": "34+wY0aOtCGYJmzn3+R09+"
+      },
+      "spineVersion": "3.8.99",
+      "width": 536.9,
+      "height": 445.07,
+      "animations": [
+        "Attack",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "黄月英",
+      "sourcePath": "英雄/黄月英/不导出/黄月英",
+      "sourceUuids": {
+        "skeleton": "5ep9wOoi1BObzUC/edahrK",
+        "atlas": "792tU1B55KQLpCR1nY68q9",
+        "image": "a2dO0hqW9GMIbwgS/tFQRA"
+      },
+      "spineVersion": "3.8.99",
+      "width": 280.37,
+      "height": 353.53,
+      "animations": [
+        "Attack",
+        "Attack2",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "黑熊_冰球巨星",
+      "sourcePath": "英雄/黑熊_冰球巨星/不导出/黑熊_冰球巨星",
+      "sourceUuids": {
+        "skeleton": "4fKpzgboJMnJzhQyRF/nBa",
+        "atlas": "78MUfSFGBI6ohElVKZF/60",
+        "image": "38iFhpZ1pImK0Ha8XaSUvG"
+      },
+      "spineVersion": "3.8.99",
+      "width": 378.01,
+      "height": 277.74,
+      "animations": [
+        "Attack",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    },
+    {
+      "scope": "hero",
+      "family": "墨子",
+      "sourcePath": "英雄/墨子/不导出/墨子",
+      "sourceUuids": {
+        "skeleton": "e366NHl/lH1K2cdQOloT5X",
+        "atlas": "2fo0MCDRpHSJgGxrOIRXBj",
+        "image": "caXs2yz2BPXrR2I0D2e5Im"
+      },
+      "spineVersion": "3.8.99",
+      "width": 768,
+      "height": 404.31,
+      "animations": [
+        "Attack",
+        "Attack_X",
+        "Dance",
+        "Die",
+        "Run",
+        "Stand",
+        "Win"
+      ],
+      "activeFiles": null
+    }
+  ]
+}

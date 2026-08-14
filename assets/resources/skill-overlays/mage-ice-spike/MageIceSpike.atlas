@@ -1,0 +1,61 @@
+MageIceSpike.png
+size: 356,554
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/Fx_baodian
+  rotate: false
+  xy: 2, 21
+  size: 242, 209
+  orig: 256, 256
+  offset: 10, 38
+  index: -1
+effect/glow
+  rotate: false
+  xy: 246, 119
+  size: 106, 106
+  orig: 128, 128
+  offset: 11, 11
+  index: -1
+effect/skill_11
+  rotate: false
+  xy: 2, 232
+  size: 266, 320
+  orig: 512, 512
+  offset: 163, 92
+  index: -1
+effect/图层 1
+  rotate: true
+  xy: 246, 2
+  size: 43, 103
+  orig: 44, 111
+  offset: 0, 0
+  index: -1
+effect/图层 2
+  rotate: false
+  xy: 270, 426
+  size: 77, 126
+  orig: 80, 127
+  offset: 0, 1
+  index: -1
+effect/图层 3
+  rotate: false
+  xy: 270, 312
+  size: 84, 112
+  orig: 88, 114
+  offset: 4, 0
+  index: -1
+effect/图层 4
+  rotate: false
+  xy: 246, 47
+  size: 82, 70
+  orig: 88, 76
+  offset: 0, 0
+  index: -1
+effect/图层 5
+  rotate: false
+  xy: 270, 227
+  size: 83, 83
+  orig: 85, 87
+  offset: 2, 0
+  index: -1

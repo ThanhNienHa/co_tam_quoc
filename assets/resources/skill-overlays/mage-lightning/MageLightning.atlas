@@ -1,0 +1,124 @@
+MageLightning.png
+size: 1629,608
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/张角雷击_01
+  rotate: true
+  xy: 2, 67
+  size: 56, 262
+  orig: 226, 529
+  offset: 72, 218
+  index: -1
+effect/张角雷击_02
+  rotate: false
+  xy: 200, 134
+  size: 154, 472
+  orig: 226, 529
+  offset: 28, 11
+  index: -1
+effect/张角雷击_03
+  rotate: false
+  xy: 2, 125
+  size: 196, 481
+  orig: 226, 529
+  offset: 5, 0
+  index: -1
+effect/张角雷击_04
+  rotate: false
+  xy: 566, 147
+  size: 189, 459
+  orig: 226, 529
+  offset: 12, 4
+  index: -1
+effect/张角雷击_05
+  rotate: false
+  xy: 356, 140
+  size: 208, 466
+  orig: 226, 529
+  offset: 1, 0
+  index: -1
+effect/张角雷击_06
+  rotate: false
+  xy: 757, 171
+  size: 211, 435
+  orig: 226, 529
+  offset: 0, 15
+  index: -1
+effect/张角雷击_07
+  rotate: false
+  xy: 970, 183
+  size: 213, 423
+  orig: 226, 529
+  offset: 0, 32
+  index: -1
+effect/张角雷击_08
+  rotate: false
+  xy: 1185, 216
+  size: 210, 390
+  orig: 226, 529
+  offset: 0, 31
+  index: -1
+effect/张角雷击_09
+  rotate: true
+  xy: 943, 9
+  size: 160, 341
+  orig: 226, 529
+  offset: 17, 33
+  index: -1
+effect/张角雷击_10
+  rotate: false
+  xy: 443, 2
+  size: 159, 136
+  orig: 226, 529
+  offset: 23, 36
+  index: -1
+effect/张角雷击_11
+  rotate: false
+  xy: 776, 4
+  size: 165, 165
+  orig: 226, 529
+  offset: 23, 37
+  index: -1
+effect/张角雷击_12
+  rotate: false
+  xy: 604, 8
+  size: 170, 137
+  orig: 226, 529
+  offset: 23, 36
+  index: -1
+effect/张角雷击_13
+  rotate: false
+  xy: 1420, 99
+  size: 173, 129
+  orig: 226, 529
+  offset: 24, 44
+  index: -1
+effect/张角雷击_14
+  rotate: false
+  xy: 266, 3
+  size: 175, 129
+  orig: 226, 529
+  offset: 25, 46
+  index: -1
+effect/张角雷击_15
+  rotate: true
+  xy: 1286, 37
+  size: 177, 132
+  orig: 226, 529
+  offset: 26, 46
+  index: -1
+球
+  rotate: false
+  xy: 1397, 230
+  size: 144, 144
+  orig: 148, 148
+  offset: 2, 2
+  index: -1
+球底
+  rotate: false
+  xy: 1397, 376
+  size: 230, 230
+  orig: 237, 237
+  offset: 4, 3
+  index: -1

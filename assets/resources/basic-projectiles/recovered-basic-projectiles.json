@@ -1,0 +1,64 @@
+{
+  "projectiles": [
+    {
+      "key": "marksman-arrow",
+      "sourcePath": "英雄/后羿/不导出/后羿_子弹",
+      "sourceUuids": {
+        "skeleton": "a7VPiksdpCx5X2hbdtB0Fa",
+        "atlas": "286R3LA0hHkqfPPZyaTyYf",
+        "image": "48DKfCtaZNa4M/6/vdvg1O"
+      },
+      "spineVersion": "3.8.99",
+      "width": 1087,
+      "height": 121,
+      "animations": [
+        "animation3"
+      ],
+      "files": [
+        "assets\\resources\\basic-projectiles\\marksman-arrow\\MarksmanArrow.json",
+        "assets\\resources\\basic-projectiles\\marksman-arrow\\MarksmanArrow.atlas",
+        "assets\\resources\\basic-projectiles\\marksman-arrow\\MarksmanArrow.png"
+      ]
+    },
+    {
+      "key": "mage-orb",
+      "sourcePath": "英雄/王昭君/不导出/王昭君_子弹",
+      "sourceUuids": {
+        "skeleton": "3abZ/bwHFDNYKOOYoJTxDF",
+        "atlas": "54cfSG4/1ClqFK7h4vowQI",
+        "image": "dbh/DO1PBFeZ6h1Bee1KPr"
+      },
+      "spineVersion": "3.8.99",
+      "width": 128,
+      "height": 128,
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\basic-projectiles\\mage-orb\\MageOrb.json",
+        "assets\\resources\\basic-projectiles\\mage-orb\\MageOrb.atlas",
+        "assets\\resources\\basic-projectiles\\mage-orb\\MageOrb.png"
+      ]
+    },
+    {
+      "key": "support-wave",
+      "sourcePath": "英雄/蔡文姬/不导出/蔡文姬_音波",
+      "sourceUuids": {
+        "skeleton": "3fp9z+X/dFqLg7m0H3Mzkf",
+        "atlas": "26jK7WtUJNBLT9zbDQPyHG",
+        "image": "8c6mxWJZtP2pc3P/6F9S88"
+      },
+      "spineVersion": "3.8.99",
+      "width": 720,
+      "height": 720,
+      "animations": [
+        "animation"
+      ],
+      "files": [
+        "assets\\resources\\basic-projectiles\\support-wave\\SupportWave.json",
+        "assets\\resources\\basic-projectiles\\support-wave\\SupportWave.atlas",
+        "assets\\resources\\basic-projectiles\\support-wave\\SupportWave.png"
+      ]
+    }
+  ]
+}

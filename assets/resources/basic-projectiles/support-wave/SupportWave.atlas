@@ -1,0 +1,12 @@
+SupportWave.png
+size: 104,134
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/yinbo
+  rotate: false
+  xy: 2, 2
+  size: 100, 130
+  orig: 154, 154
+  offset: 20, 12
+  index: -1

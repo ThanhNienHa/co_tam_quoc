@@ -1,0 +1,163 @@
+﻿{
+    "files":  19525,
+    "bytes":  721580785,
+    "bundles":  [
+                    {
+                        "name":  "Actor",
+                        "files":  6547,
+                        "bytes":  350641898
+                    },
+                    {
+                        "name":  "Audio",
+                        "files":  670,
+                        "bytes":  13015410
+                    },
+                    {
+                        "name":  "Code",
+                        "files":  9,
+                        "bytes":  5575342
+                    },
+                    {
+                        "name":  "DynamicSplash",
+                        "files":  2,
+                        "bytes":  913
+                    },
+                    {
+                        "name":  "Editor",
+                        "files":  125,
+                        "bytes":  21564034
+                    },
+                    {
+                        "name":  "Effect",
+                        "files":  517,
+                        "bytes":  15216662
+                    },
+                    {
+                        "name":  "Icon",
+                        "files":  7239,
+                        "bytes":  70404328
+                    },
+                    {
+                        "name":  "internal",
+                        "files":  3,
+                        "bytes":  405137
+                    },
+                    {
+                        "name":  "Json",
+                        "files":  397,
+                        "bytes":  3458647
+                    },
+                    {
+                        "name":  "Json_banshu",
+                        "files":  154,
+                        "bytes":  2031375
+                    },
+                    {
+                        "name":  "main",
+                        "files":  16,
+                        "bytes":  2050958
+                    },
+                    {
+                        "name":  "NativeSDK",
+                        "files":  2,
+                        "bytes":  11008
+                    },
+                    {
+                        "name":  "Public",
+                        "files":  18,
+                        "bytes":  124127
+                    },
+                    {
+                        "name":  "Scene",
+                        "files":  994,
+                        "bytes":  95450547
+                    },
+                    {
+                        "name":  "Script",
+                        "files":  4,
+                        "bytes":  5041543
+                    },
+                    {
+                        "name":  "Script2",
+                        "files":  2,
+                        "bytes":  4957135
+                    },
+                    {
+                        "name":  "UI",
+                        "files":  2813,
+                        "bytes":  128315680
+                    },
+                    {
+                        "name":  "UIXML",
+                        "files":  4,
+                        "bytes":  587774
+                    },
+                    {
+                        "name":  "version",
+                        "files":  7,
+                        "bytes":  2718908
+                    },
+                    {
+                        "name":  "YouaiSDK",
+                        "files":  2,
+                        "bytes":  9359
+                    }
+                ],
+    "extensions":  [
+                       {
+                           "extension":  ".json",
+                           "files":  12887,
+                           "bytes":  129140554
+                       },
+                       {
+                           "extension":  ".astc",
+                           "files":  4447,
+                           "bytes":  542234712
+                       },
+                       {
+                           "extension":  ".atlas",
+                           "files":  1156,
+                           "bytes":  2898484
+                       },
+                       {
+                           "extension":  ".bin",
+                           "files":  622,
+                           "bytes":  4141036
+                       },
+                       {
+                           "extension":  ".mp3",
+                           "files":  336,
+                           "bytes":  12953962
+                       },
+                       {
+                           "extension":  ".jpg",
+                           "files":  50,
+                           "bytes":  8947775
+                       },
+                       {
+                           "extension":  ".jsc",
+                           "files":  20,
+                           "bytes":  10070348
+                       },
+                       {
+                           "extension":  ".manifest",
+                           "files":  2,
+                           "bytes":  2717484
+                       },
+                       {
+                           "extension":  ".png",
+                           "files":  2,
+                           "bytes":  2918506
+                       },
+                       {
+                           "extension":  ".ttf",
+                           "files":  2,
+                           "bytes":  5556832
+                       },
+                       {
+                           "extension":  "",
+                           "files":  1,
+                           "bytes":  1092
+                       }
+                   ]
+}

@@ -1,0 +1,54 @@
+MageFireballZhangLiang.png
+size: 629,81
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/fx_anhuo_00
+  rotate: true
+  xy: 592, 43
+  size: 36, 35
+  orig: 38, 38
+  offset: 1, 1
+  index: -1
+effect/fx_huo_01
+  rotate: true
+  xy: 2, 2
+  size: 77, 97
+  orig: 77, 120
+  offset: 0, 0
+  index: -1
+effect/fx_huo_02
+  rotate: true
+  xy: 101, 2
+  size: 77, 97
+  orig: 77, 120
+  offset: 0, 0
+  index: -1
+effect/fx_huo_03
+  rotate: true
+  xy: 200, 2
+  size: 77, 97
+  orig: 77, 120
+  offset: 0, 0
+  index: -1
+effect/fx_huo_04
+  rotate: true
+  xy: 299, 2
+  size: 77, 97
+  orig: 77, 120
+  offset: 0, 0
+  index: -1
+effect/fx_huo_05
+  rotate: true
+  xy: 496, 2
+  size: 77, 94
+  orig: 77, 120
+  offset: 0, 0
+  index: -1
+effect/fx_huo_06
+  rotate: true
+  xy: 398, 2
+  size: 77, 96
+  orig: 77, 120
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,96 @@
+SupportShield.png
+size: 321,930
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/hudun_01
+  rotate: false
+  xy: 2, 398
+  size: 171, 130
+  orig: 229, 180
+  offset: 34, 24
+  index: -1
+effect/hudun_02
+  rotate: false
+  xy: 2, 265
+  size: 166, 131
+  orig: 229, 180
+  offset: 38, 23
+  index: -1
+effect/hudun_03
+  rotate: true
+  xy: 182, 572
+  size: 175, 132
+  orig: 229, 180
+  offset: 28, 22
+  index: -1
+effect/hudun_04
+  rotate: false
+  xy: 2, 796
+  size: 180, 132
+  orig: 229, 180
+  offset: 22, 22
+  index: -1
+effect/hudun_05
+  rotate: true
+  xy: 184, 749
+  size: 179, 132
+  orig: 229, 180
+  offset: 21, 22
+  index: -1
+effect/hudun_06
+  rotate: false
+  xy: 2, 663
+  size: 178, 131
+  orig: 229, 180
+  offset: 21, 23
+  index: -1
+effect/hudun_07
+  rotate: false
+  xy: 2, 530
+  size: 177, 131
+  orig: 229, 180
+  offset: 21, 23
+  index: -1
+effect/hudun_08
+  rotate: false
+  xy: 2, 132
+  size: 153, 131
+  orig: 229, 180
+  offset: 39, 23
+  index: -1
+effect/hudun_09
+  rotate: false
+  xy: 175, 282
+  size: 141, 132
+  orig: 229, 180
+  offset: 37, 22
+  index: -1
+effect/hudun_10
+  rotate: true
+  xy: 181, 416
+  size: 154, 132
+  orig: 229, 180
+  offset: 32, 22
+  index: -1
+effect/hudun_11
+  rotate: false
+  xy: 2, 2
+  size: 129, 128
+  orig: 229, 180
+  offset: 49, 26
+  index: -1
+effect/hudun_12
+  rotate: false
+  xy: 157, 22
+  size: 147, 128
+  orig: 229, 180
+  offset: 51, 26
+  index: -1
+effect/hudun_13
+  rotate: false
+  xy: 170, 152
+  size: 149, 128
+  orig: 229, 180
+  offset: 51, 26
+  index: -1

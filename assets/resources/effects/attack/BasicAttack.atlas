@@ -1,0 +1,54 @@
+BasicAttack.png
+size: 728,121
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tongyong_shouji_01
+  rotate: false
+  xy: 2, 6
+  size: 138, 113
+  orig: 160, 160
+  offset: 14, 25
+  index: -1
+tongyong_shouji_02
+  rotate: true
+  xy: 452, 12
+  size: 107, 91
+  orig: 160, 160
+  offset: 27, 33
+  index: -1
+tongyong_shouji_03
+  rotate: true
+  xy: 643, 14
+  size: 105, 83
+  orig: 160, 160
+  offset: 23, 33
+  index: -1
+tongyong_shouji_04
+  rotate: true
+  xy: 361, 7
+  size: 112, 89
+  orig: 160, 160
+  offset: 19, 31
+  index: -1
+tongyong_shouji_05
+  rotate: true
+  xy: 545, 18
+  size: 101, 96
+  orig: 160, 160
+  offset: 32, 29
+  index: -1
+tongyong_shouji_06
+  rotate: true
+  xy: 256, 10
+  size: 109, 103
+  orig: 160, 160
+  offset: 27, 27
+  index: -1
+tongyong_shouji_07
+  rotate: true
+  xy: 142, 2
+  size: 117, 112
+  orig: 160, 160
+  offset: 23, 23
+  index: -1

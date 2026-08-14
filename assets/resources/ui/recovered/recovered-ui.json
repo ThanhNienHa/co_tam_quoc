@@ -1,0 +1,14 @@
+{
+  "textures": [
+    {
+      "key": "battle-backdrop",
+      "sourcePath": "大乱斗_背景_atlas0",
+      "file": "assets\\resources\\ui\\recovered\\BattleBackdrop.png"
+    },
+    {
+      "key": "battle-versus",
+      "sourcePath": "战斗VS_atlas1",
+      "file": "assets\\resources\\ui\\recovered\\BattleVersus.png"
+    }
+  ]
+}

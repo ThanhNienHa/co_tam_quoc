@@ -1,0 +1,33 @@
+MageUltimateBurst.png
+size: 523,138
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/自爆/T_glow_10
+  rotate: false
+  xy: 330, 18
+  size: 118, 118
+  orig: 128, 128
+  offset: 5, 4
+  index: -1
+eff/自爆/guangshu
+  rotate: true
+  xy: 2, 4
+  size: 132, 190
+  orig: 300, 300
+  offset: 83, 34
+  index: -1
+eff/自爆/qiu
+  rotate: false
+  xy: 450, 63
+  size: 71, 73
+  orig: 73, 75
+  offset: 1, 1
+  index: -1
+faqiu
+  rotate: false
+  xy: 194, 2
+  size: 134, 134
+  orig: 134, 134
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,110 @@
+AttackBuffLoop.png
+size: 830,548
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+攻击_01
+  rotate: true
+  xy: 669, 366
+  size: 180, 159
+  orig: 180, 206
+  offset: 0, 19
+  index: -1
+攻击_03
+  rotate: true
+  xy: 507, 366
+  size: 180, 160
+  orig: 180, 206
+  offset: 0, 18
+  index: -1
+攻击_05
+  rotate: true
+  xy: 501, 184
+  size: 180, 161
+  orig: 180, 206
+  offset: 0, 17
+  index: -1
+攻击_07
+  rotate: true
+  xy: 499, 2
+  size: 180, 162
+  orig: 180, 206
+  offset: 0, 16
+  index: -1
+攻击_09
+  rotate: true
+  xy: 178, 366
+  size: 180, 163
+  orig: 180, 206
+  offset: 0, 15
+  index: -1
+攻击_11
+  rotate: true
+  xy: 2, 2
+  size: 180, 164
+  orig: 180, 206
+  offset: 0, 14
+  index: -1
+攻击_13
+  rotate: true
+  xy: 168, 2
+  size: 180, 164
+  orig: 180, 206
+  offset: 0, 14
+  index: -1
+攻击_15
+  rotate: true
+  xy: 170, 184
+  size: 180, 164
+  orig: 180, 206
+  offset: 0, 14
+  index: -1
+攻击_17
+  rotate: true
+  xy: 664, 184
+  size: 180, 160
+  orig: 180, 206
+  offset: 0, 18
+  index: -1
+攻击_19
+  rotate: true
+  xy: 663, 2
+  size: 180, 161
+  orig: 180, 206
+  offset: 0, 17
+  index: -1
+攻击_21
+  rotate: true
+  xy: 343, 366
+  size: 180, 162
+  orig: 180, 206
+  offset: 0, 16
+  index: -1
+攻击_23
+  rotate: true
+  xy: 334, 2
+  size: 180, 163
+  orig: 180, 206
+  offset: 0, 15
+  index: -1
+攻击_25
+  rotate: true
+  xy: 336, 184
+  size: 180, 163
+  orig: 180, 206
+  offset: 0, 15
+  index: -1
+攻击_27
+  rotate: true
+  xy: 2, 184
+  size: 180, 166
+  orig: 180, 206
+  offset: 0, 14
+  index: -1
+攻击_29
+  rotate: true
+  xy: 2, 366
+  size: 180, 174
+  orig: 180, 206
+  offset: 0, 14
+  index: -1

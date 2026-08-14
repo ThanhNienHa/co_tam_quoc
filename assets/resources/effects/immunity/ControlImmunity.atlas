@@ -1,0 +1,110 @@
+ControlImmunity.png
+size: 309,511
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+免晕_01
+  rotate: false
+  xy: 214, 19
+  size: 81, 96
+  orig: 120, 120
+  offset: 19, 10
+  index: -1
+免晕_03
+  rotate: false
+  xy: 218, 411
+  size: 89, 98
+  orig: 120, 120
+  offset: 16, 10
+  index: -1
+免晕_05
+  rotate: true
+  xy: 2, 2
+  size: 95, 100
+  orig: 120, 120
+  offset: 13, 9
+  index: -1
+免晕_07
+  rotate: true
+  xy: 109, 101
+  size: 98, 103
+  orig: 120, 120
+  offset: 11, 8
+  index: -1
+免晕_09
+  rotate: true
+  xy: 109, 201
+  size: 100, 103
+  orig: 120, 120
+  offset: 10, 8
+  index: -1
+免晕_11
+  rotate: true
+  xy: 2, 407
+  size: 102, 106
+  orig: 120, 120
+  offset: 9, 6
+  index: -1
+免晕_13
+  rotate: true
+  xy: 2, 303
+  size: 102, 105
+  orig: 120, 120
+  offset: 9, 7
+  index: -1
+免晕_15
+  rotate: true
+  xy: 109, 303
+  size: 102, 105
+  orig: 120, 120
+  offset: 9, 7
+  index: -1
+免晕_17
+  rotate: true
+  xy: 110, 407
+  size: 102, 106
+  orig: 120, 120
+  offset: 9, 6
+  index: -1
+免晕_19
+  rotate: true
+  xy: 2, 200
+  size: 101, 105
+  orig: 120, 120
+  offset: 9, 7
+  index: -1
+免晕_21
+  rotate: true
+  xy: 2, 99
+  size: 99, 102
+  orig: 120, 120
+  offset: 10, 8
+  index: -1
+免晕_23
+  rotate: true
+  xy: 106, 3
+  size: 96, 101
+  orig: 120, 120
+  offset: 11, 8
+  index: -1
+免晕_25
+  rotate: false
+  xy: 216, 215
+  size: 91, 96
+  orig: 120, 120
+  offset: 14, 10
+  index: -1
+免晕_27
+  rotate: false
+  xy: 214, 117
+  size: 85, 96
+  orig: 120, 120
+  offset: 17, 10
+  index: -1
+免晕_29
+  rotate: false
+  xy: 218, 313
+  size: 86, 96
+  orig: 120, 120
+  offset: 17, 10
+  index: -1

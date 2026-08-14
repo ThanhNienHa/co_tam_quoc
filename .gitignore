@@ -1,0 +1,43 @@
+# Cocos Creator generated data
+/library/
+/local/
+/temp/
+/build/
+/build-windows-release/
+/profiles/
+/native/engine/
+/.creator/
+
+# Dependencies and local tooling state
+/node_modules/
+/.claude/
+/test-results/
+*.log
+
+# Local preview and test captures kept at the project root
+/*.png
+
+# Recovered APK runtime is archived separately; runtime assets used by the
+# game remain tracked under assets/resources/.
+/recovered-runtime/
+*.apk
+*.xapk
+*.apks
+*.aab
+*.obb
+
+# Secrets and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*.keystore
+*.jks
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

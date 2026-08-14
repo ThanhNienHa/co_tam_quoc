@@ -1,0 +1,12 @@
+FighterSwordSunCe.png
+size: 104,53
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/刀波
+  rotate: false
+  xy: 2, 2
+  size: 100, 49
+  orig: 100, 50
+  offset: 0, 0
+  index: -1

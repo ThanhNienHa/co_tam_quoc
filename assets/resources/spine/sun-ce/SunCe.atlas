@@ -1,0 +1,229 @@
+SunCe.png
+size: 498,110
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L jiao
+  rotate: true
+  xy: 24, 3
+  size: 11, 5
+  orig: 11, 5
+  offset: 0, 0
+  index: -1
+L1
+  rotate: true
+  xy: 82, 5
+  size: 9, 8
+  orig: 9, 8
+  offset: 0, 0
+  index: -1
+L2
+  rotate: true
+  xy: 258, 45
+  size: 63, 49
+  orig: 63, 49
+  offset: 0, 0
+  index: -1
+R jiao
+  rotate: true
+  xy: 31, 3
+  size: 11, 5
+  orig: 11, 5
+  offset: 0, 0
+  index: -1
+R1
+  rotate: false
+  xy: 286, 4
+  size: 46, 39
+  orig: 46, 39
+  offset: 0, 0
+  index: -1
+R2
+  rotate: false
+  xy: 92, 6
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+dou peng
+  rotate: false
+  xy: 2, 16
+  size: 91, 92
+  orig: 91, 92
+  offset: 0, 0
+  index: -1
+jian
+  rotate: true
+  xy: 309, 45
+  size: 63, 49
+  orig: 63, 49
+  offset: 0, 0
+  index: -1
+jian jia
+  rotate: true
+  xy: 360, 48
+  size: 60, 37
+  orig: 60, 37
+  offset: 0, 0
+  index: -1
+jian qiao
+  rotate: false
+  xy: 334, 5
+  size: 48, 38
+  orig: 48, 38
+  offset: 0, 0
+  index: -1
+jianbing
+  rotate: true
+  xy: 438, 89
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+jie 1
+  rotate: false
+  xy: 2, 3
+  size: 9, 11
+  orig: 11, 11
+  offset: 2, 0
+  index: -1
+jie 2
+  rotate: false
+  xy: 438, 79
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+jie 3
+  rotate: true
+  xy: 38, 4
+  size: 10, 23
+  orig: 10, 24
+  offset: 0, 0
+  index: -1
+jie 4
+  rotate: true
+  xy: 63, 5
+  size: 9, 17
+  orig: 16, 28
+  offset: 5, 4
+  index: -1
+ling zi
+  rotate: true
+  xy: 225, 38
+  size: 70, 31
+  orig: 70, 31
+  offset: 0, 0
+  index: -1
+ma wei
+  rotate: false
+  xy: 158, 34
+  size: 65, 74
+  orig: 65, 74
+  offset: 0, 0
+  index: -1
+qun zi
+  rotate: false
+  xy: 458, 73
+  size: 38, 35
+  orig: 40, 35
+  offset: 0, 0
+  index: -1
+r3
+  rotate: false
+  xy: 384, 2
+  size: 48, 44
+  orig: 55, 44
+  offset: 0, 0
+  index: -1
+shen ti
+  rotate: true
+  xy: 95, 32
+  size: 76, 61
+  orig: 76, 61
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 458, 38
+  size: 33, 38
+  orig: 33, 38
+  offset: 0, 0
+  index: -1
+tou fa 1
+  rotate: false
+  xy: 434, 3
+  size: 22, 50
+  orig: 22, 50
+  offset: 0, 0
+  index: -1
+tou fa 2
+  rotate: false
+  xy: 219, 3
+  size: 44, 29
+  orig: 44, 29
+  offset: 0, 0
+  index: -1
+tou kui 1
+  rotate: true
+  xy: 458, 4
+  size: 32, 29
+  orig: 32, 29
+  offset: 0, 0
+  index: -1
+tou kui 2
+  rotate: false
+  xy: 438, 57
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+tou kui 3
+  rotate: true
+  xy: 399, 55
+  size: 53, 37
+  orig: 53, 37
+  offset: 0, 0
+  index: -1
+tou kui 4
+  rotate: true
+  xy: 102, 2
+  size: 28, 29
+  orig: 30, 29
+  offset: 0, 0
+  index: -1
+tou kui 5
+  rotate: false
+  xy: 201, 2
+  size: 16, 30
+  orig: 16, 33
+  offset: 0, 3
+  index: -1
+yao dai 2
+  rotate: true
+  xy: 265, 2
+  size: 41, 19
+  orig: 41, 19
+  offset: 0, 0
+  index: -1
+yao dai 3
+  rotate: true
+  xy: 182, 2
+  size: 30, 17
+  orig: 30, 17
+  offset: 0, 0
+  index: -1
+zhi cheng
+  rotate: false
+  xy: 13, 3
+  size: 9, 11
+  orig: 9, 11
+  offset: 0, 0
+  index: -1
+船/jianguang
+  rotate: false
+  xy: 133, 3
+  size: 47, 27
+  orig: 51, 32
+  offset: 3, 2
+  index: -1

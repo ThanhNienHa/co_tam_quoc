@@ -1,0 +1,19 @@
+SupportBubble.png
+size: 205,134
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dun
+  rotate: true
+  xy: 2, 2
+  size: 130, 132
+  orig: 150, 150
+  offset: 10, 9
+  index: -1
+dun1
+  rotate: true
+  xy: 136, 28
+  size: 104, 67
+  orig: 150, 150
+  offset: 23, 23
+  index: -1

@@ -1,0 +1,488 @@
+ZhouYu.png
+size: 1901,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+G-1
+  rotate: true
+  xy: 40, 3
+  size: 22, 26
+  orig: 22, 26
+  offset: 0, 0
+  index: -1
+G-2
+  rotate: false
+  xy: 68, 4
+  size: 30, 21
+  orig: 30, 22
+  offset: 0, 0
+  index: -1
+G-3
+  rotate: true
+  xy: 100, 4
+  size: 21, 16
+  orig: 21, 16
+  offset: 0, 0
+  index: -1
+G-4
+  rotate: true
+  xy: 1710, 36
+  size: 35, 31
+  orig: 35, 31
+  offset: 0, 0
+  index: -1
+G-6
+  rotate: false
+  xy: 271, 8
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+G5-1
+  rotate: false
+  xy: 128, 5
+  size: 42, 20
+  orig: 42, 20
+  offset: 0, 0
+  index: -1
+G5-2
+  rotate: false
+  xy: 1550, 27
+  size: 36, 41
+  orig: 36, 41
+  offset: 0, 0
+  index: -1
+G5-3
+  rotate: true
+  xy: 347, 11
+  size: 16, 27
+  orig: 20, 32
+  offset: 0, 5
+  index: -1
+G5-4
+  rotate: false
+  xy: 319, 10
+  size: 26, 17
+  orig: 26, 17
+  offset: 0, 0
+  index: -1
+G5-5
+  rotate: true
+  xy: 118, 4
+  size: 21, 8
+  orig: 21, 8
+  offset: 0, 0
+  index: -1
+L1
+  rotate: false
+  xy: 328, 2
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+L2
+  rotate: true
+  xy: 1475, 8
+  size: 49, 37
+  orig: 49, 37
+  offset: 0, 0
+  index: -1
+SQ-1
+  rotate: false
+  xy: 1616, 33
+  size: 92, 35
+  orig: 94, 35
+  offset: 0, 0
+  index: -1
+effect1/激光/jg
+  rotate: true
+  xy: 1764, 235
+  size: 32, 130
+  orig: 48, 134
+  offset: 8, 2
+  index: -1
+effect2/jgb_00056
+  rotate: false
+  xy: 1661, 171
+  size: 96, 96
+  orig: 276, 263
+  offset: 86, 38
+  index: -1
+effect2/jgb_00057
+  rotate: false
+  xy: 1478, 70
+  size: 181, 197
+  orig: 276, 263
+  offset: 47, 0
+  index: -1
+effect2/jgb_00058
+  rotate: true
+  xy: 1065, 58
+  size: 209, 206
+  orig: 276, 263
+  offset: 40, 1
+  index: -1
+effect2/jgb_00059
+  rotate: true
+  xy: 431, 32
+  size: 235, 220
+  orig: 276, 263
+  offset: 35, 2
+  index: -1
+effect2/jgb_00060
+  rotate: true
+  xy: 2, 27
+  size: 240, 223
+  orig: 276, 263
+  offset: 35, 5
+  index: -1
+effect2/jgb_00061
+  rotate: true
+  xy: 653, 32
+  size: 235, 203
+  orig: 276, 263
+  offset: 39, 25
+  index: -1
+effect2/jgb_00062
+  rotate: true
+  xy: 227, 29
+  size: 238, 202
+  orig: 276, 263
+  offset: 35, 24
+  index: -1
+effect2/jgb_00063
+  rotate: true
+  xy: 1273, 59
+  size: 208, 203
+  orig: 276, 263
+  offset: 31, 23
+  index: -1
+effect2/jgb_00064
+  rotate: true
+  xy: 858, 50
+  size: 217, 205
+  orig: 276, 263
+  offset: 26, 21
+  index: -1
+effect2/jgq
+  rotate: false
+  xy: 881, 2
+  size: 45, 46
+  orig: 52, 53
+  offset: 4, 2
+  index: -1
+jiao L
+  rotate: false
+  xy: 271, 2
+  size: 9, 4
+  orig: 9, 6
+  offset: 0, 2
+  index: -1
+jiao R
+  rotate: false
+  xy: 282, 2
+  size: 8, 4
+  orig: 8, 4
+  offset: 0, 0
+  index: -1
+shen ti
+  rotate: false
+  xy: 1082, 2
+  size: 57, 54
+  orig: 57, 54
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 1514, 24
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+tou guan
+  rotate: true
+  xy: 1588, 30
+  size: 38, 26
+  orig: 38, 26
+  offset: 0, 0
+  index: -1
+wu qi
+  rotate: false
+  xy: 1141, 3
+  size: 63, 53
+  orig: 63, 53
+  offset: 0, 0
+  index: -1
+xiu zi
+  rotate: true
+  xy: 928, 3
+  size: 45, 64
+  orig: 45, 64
+  offset: 0, 0
+  index: -1
+yao dai
+  rotate: false
+  xy: 398, 5
+  size: 28, 8
+  orig: 28, 8
+  offset: 0, 0
+  index: -1
+yi fu 1
+  rotate: true
+  xy: 2, 3
+  size: 22, 36
+  orig: 26, 38
+  offset: 0, 2
+  index: -1
+yi fu 2
+  rotate: true
+  xy: 1294, 2
+  size: 55, 101
+  orig: 55, 101
+  offset: 0, 0
+  index: -1
+yi fu 3
+  rotate: true
+  xy: 233, 3
+  size: 24, 36
+  orig: 24, 37
+  offset: 0, 0
+  index: -1
+yi fu 4
+  rotate: true
+  xy: 172, 5
+  size: 20, 37
+  orig: 20, 37
+  offset: 0, 0
+  index: -1
+yi fu 5
+  rotate: false
+  xy: 1443, 7
+  size: 30, 50
+  orig: 32, 51
+  offset: 0, 1
+  index: -1
+yi fu 6
+  rotate: true
+  xy: 994, 4
+  size: 44, 86
+  orig: 44, 86
+  offset: 0, 0
+  index: -1
+yi fu 8
+  rotate: false
+  xy: 1661, 73
+  size: 74, 96
+  orig: 74, 96
+  offset: 0, 0
+  index: -1
+yi fu7
+  rotate: true
+  xy: 1206, 6
+  size: 50, 86
+  orig: 63, 86
+  offset: 0, 0
+  index: -1
+zhuang shi 1
+  rotate: false
+  xy: 388, 4
+  size: 8, 9
+  orig: 9, 9
+  offset: 1, 0
+  index: -1
+zhuang shi 2
+  rotate: false
+  xy: 376, 3
+  size: 10, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+zhuang shi 3
+  rotate: false
+  xy: 376, 15
+  size: 30, 12
+  orig: 30, 12
+  offset: 0, 0
+  index: -1
+zhuang shi 4
+  rotate: false
+  xy: 1397, 7
+  size: 44, 50
+  orig: 44, 50
+  offset: 0, 0
+  index: -1
+zhuang shi 5
+  rotate: false
+  xy: 336, 2
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+zhuang shi 6
+  rotate: false
+  xy: 319, 2
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+zhuang shi 7
+  rotate: false
+  xy: 310, 9
+  size: 7, 18
+  orig: 7, 18
+  offset: 0, 0
+  index: -1
+zhuang shi 8
+  rotate: false
+  xy: 299, 9
+  size: 9, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+zhuang shi 9
+  rotate: false
+  xy: 211, 5
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+周瑜神兵_xj/11_000
+  rotate: false
+  xy: 506, 2
+  size: 73, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_001
+  rotate: false
+  xy: 1616, 3
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_002
+  rotate: false
+  xy: 1690, 3
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_003
+  rotate: true
+  xy: 1737, 97
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_004
+  rotate: true
+  xy: 1764, 23
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_005
+  rotate: false
+  xy: 581, 2
+  size: 73, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_006
+  rotate: false
+  xy: 656, 2
+  size: 73, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_007
+  rotate: false
+  xy: 731, 2
+  size: 73, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_008
+  rotate: false
+  xy: 1759, 205
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_009
+  rotate: false
+  xy: 1759, 175
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_010
+  rotate: true
+  xy: 1767, 101
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_011
+  rotate: true
+  xy: 1794, 27
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_012
+  rotate: true
+  xy: 1797, 101
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_013
+  rotate: false
+  xy: 806, 2
+  size: 73, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_014
+  rotate: false
+  xy: 1827, 145
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_015
+  rotate: false
+  xy: 1827, 115
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_016
+  rotate: false
+  xy: 1827, 85
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_017
+  rotate: false
+  xy: 1824, 55
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_018
+  rotate: false
+  xy: 1824, 25
+  size: 72, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1
+周瑜神兵_xj/11_019
+  rotate: false
+  xy: 431, 2
+  size: 73, 28
+  orig: 81, 41
+  offset: 7, 6
+  index: -1

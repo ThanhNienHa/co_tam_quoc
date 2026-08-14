@@ -1,0 +1,362 @@
+SunShangXiang.png
+size: 364,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L 2
+  rotate: false
+  xy: 311, 7
+  size: 17, 15
+  orig: 19, 15
+  offset: 0, 0
+  index: -1
+L 3
+  rotate: false
+  xy: 311, 24
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+Lshou
+  rotate: false
+  xy: 82, 38
+  size: 13, 12
+  orig: 14, 12
+  offset: 1, 0
+  index: -1
+R 3
+  rotate: true
+  xy: 292, 15
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+Rshou
+  rotate: true
+  xy: 339, 87
+  size: 12, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+SQ-1
+  rotate: false
+  xy: 81, 81
+  size: 88, 59
+  orig: 88, 59
+  offset: 0, 0
+  index: -1
+SQLshou 2
+  rotate: false
+  xy: 129, 3
+  size: 13, 9
+  orig: 14, 12
+  offset: 1, 3
+  index: -1
+er huan
+  rotate: false
+  xy: 171, 82
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+fa guan
+  rotate: true
+  xy: 144, 4
+  size: 8, 12
+  orig: 8, 12
+  offset: 0, 0
+  index: -1
+fa ji
+  rotate: false
+  xy: 292, 37
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+hou bai 1
+  rotate: false
+  xy: 158, 43
+  size: 20, 36
+  orig: 20, 36
+  offset: 0, 0
+  index: -1
+kui jia
+  rotate: true
+  xy: 336, 34
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+liu hai 1
+  rotate: false
+  xy: 343, 114
+  size: 19, 26
+  orig: 19, 26
+  offset: 0, 0
+  index: -1
+liu hai 2
+  rotate: false
+  xy: 331, 26
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1
+liu hai 3
+  rotate: false
+  xy: 293, 55
+  size: 15, 29
+  orig: 15, 29
+  offset: 0, 0
+  index: -1
+liu hai 4
+  rotate: false
+  xy: 347, 26
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+pao
+  rotate: false
+  xy: 171, 93
+  size: 89, 47
+  orig: 89, 49
+  offset: 0, 2
+  index: -1
+qun bai
+  rotate: false
+  xy: 135, 14
+  size: 21, 36
+  orig: 21, 36
+  offset: 0, 0
+  index: -1
+shen ti
+  rotate: false
+  xy: 244, 2
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 2, 2
+  size: 33, 31
+  orig: 50, 37
+  offset: 0, 6
+  index: -1
+tou fa 1
+  rotate: false
+  xy: 2, 66
+  size: 77, 74
+  orig: 77, 74
+  offset: 0, 0
+  index: -1
+tou fa 3
+  rotate: true
+  xy: 97, 3
+  size: 18, 30
+  orig: 18, 30
+  offset: 0, 0
+  index: -1
+tou1
+  rotate: true
+  xy: 35, 2
+  size: 33, 31
+  orig: 50, 37
+  offset: 0, 6
+  index: -1
+tui 1
+  rotate: true
+  xy: 338, 51
+  size: 12, 24
+  orig: 12, 24
+  offset: 0, 0
+  index: -1
+tui 2
+  rotate: true
+  xy: 339, 101
+  size: 11, 23
+  orig: 11, 23
+  offset: 0, 0
+  index: -1
+tui 3
+  rotate: false
+  xy: 270, 3
+  size: 20, 24
+  orig: 20, 24
+  offset: 0, 0
+  index: -1
+tui 4
+  rotate: true
+  xy: 338, 65
+  size: 20, 24
+  orig: 20, 25
+  offset: 0, 1
+  index: -1
+yao  sheng 1
+  rotate: false
+  xy: 158, 37
+  size: 12, 4
+  orig: 12, 4
+  offset: 0, 0
+  index: -1
+yao  sheng 2
+  rotate: true
+  xy: 310, 43
+  size: 6, 24
+  orig: 6, 24
+  offset: 0, 0
+  index: -1
+yao dai 1
+  rotate: false
+  xy: 292, 2
+  size: 17, 11
+  orig: 17, 11
+  offset: 0, 0
+  index: -1
+yao dai 2
+  rotate: true
+  xy: 355, 35
+  size: 14, 7
+  orig: 14, 7
+  offset: 0, 0
+  index: -1
+孙尚香神兵/111_000
+  rotate: false
+  xy: 42, 37
+  size: 38, 27
+  orig: 59, 45
+  offset: 11, 8
+  index: -1
+孙尚香神兵/111_001
+  rotate: false
+  xy: 262, 114
+  size: 38, 26
+  orig: 59, 45
+  offset: 11, 8
+  index: -1
+孙尚香神兵/111_002
+  rotate: false
+  xy: 262, 86
+  size: 37, 26
+  orig: 59, 45
+  offset: 11, 8
+  index: -1
+孙尚香神兵/111_003
+  rotate: false
+  xy: 180, 65
+  size: 36, 26
+  orig: 59, 45
+  offset: 11, 8
+  index: -1
+孙尚香神兵/111_004
+  rotate: false
+  xy: 218, 36
+  size: 35, 27
+  orig: 59, 45
+  offset: 11, 8
+  index: -1
+孙尚香神兵/111_005
+  rotate: false
+  xy: 82, 52
+  size: 36, 27
+  orig: 59, 45
+  offset: 10, 8
+  index: -1
+孙尚香神兵/111_006
+  rotate: false
+  xy: 120, 52
+  size: 36, 27
+  orig: 59, 45
+  offset: 10, 8
+  index: -1
+孙尚香神兵/111_007
+  rotate: false
+  xy: 256, 57
+  size: 35, 27
+  orig: 59, 45
+  offset: 12, 8
+  index: -1
+孙尚香神兵/111_008
+  rotate: false
+  xy: 97, 23
+  size: 36, 27
+  orig: 59, 45
+  offset: 11, 8
+  index: -1
+孙尚香神兵/111_009
+  rotate: false
+  xy: 255, 29
+  size: 35, 26
+  orig: 59, 45
+  offset: 12, 8
+  index: -1
+孙尚香神兵/111_010
+  rotate: false
+  xy: 302, 87
+  size: 35, 26
+  orig: 59, 45
+  offset: 11, 8
+  index: -1
+孙尚香神兵/111_011
+  rotate: false
+  xy: 302, 115
+  size: 39, 25
+  orig: 59, 45
+  offset: 11, 8
+  index: -1
+孙尚香神兵/111_012
+  rotate: false
+  xy: 218, 65
+  size: 36, 26
+  orig: 59, 45
+  offset: 14, 8
+  index: -1
+孙尚香神兵/111_013
+  rotate: false
+  xy: 180, 37
+  size: 36, 26
+  orig: 59, 45
+  offset: 13, 8
+  index: -1
+孙尚香神兵/111_014
+  rotate: true
+  xy: 310, 51
+  size: 34, 26
+  orig: 59, 45
+  offset: 14, 8
+  index: -1
+孙尚香神兵/111_015
+  rotate: true
+  xy: 158, 2
+  size: 33, 26
+  orig: 59, 45
+  offset: 13, 8
+  index: -1
+孙尚香神兵/111_016
+  rotate: true
+  xy: 186, 2
+  size: 32, 27
+  orig: 59, 45
+  offset: 13, 8
+  index: -1
+孙尚香神兵/111_017
+  rotate: true
+  xy: 215, 2
+  size: 32, 27
+  orig: 59, 45
+  offset: 13, 8
+  index: -1
+孙尚香神兵/111_018
+  rotate: true
+  xy: 68, 2
+  size: 33, 27
+  orig: 59, 45
+  offset: 12, 8
+  index: -1
+孙尚香神兵/111_019
+  rotate: false
+  xy: 2, 37
+  size: 38, 27
+  orig: 59, 45
+  offset: 12, 8
+  index: -1

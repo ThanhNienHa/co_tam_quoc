@@ -1,0 +1,12 @@
+MarksmanArrow.png
+size: 238,34
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zidan
+  rotate: false
+  xy: 2, 2
+  size: 234, 30
+  orig: 544, 61
+  offset: 274, 12
+  index: -1

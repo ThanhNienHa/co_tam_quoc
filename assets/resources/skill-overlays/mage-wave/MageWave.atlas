@@ -1,0 +1,75 @@
+MageWave.png
+size: 2005,1058
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dandao/1_00001
+  rotate: true
+  xy: 2, 495
+  size: 561, 382
+  orig: 616, 580
+  offset: 50, 93
+  index: -1
+dandao/1_00003
+  rotate: true
+  xy: 770, 520
+  size: 536, 382
+  orig: 616, 580
+  offset: 75, 93
+  index: -1
+dandao/1_00005
+  rotate: true
+  xy: 386, 510
+  size: 546, 382
+  orig: 616, 580
+  offset: 65, 93
+  index: -1
+dandao/1_00007
+  rotate: true
+  xy: 1605, 158
+  size: 434, 382
+  orig: 616, 580
+  offset: 177, 93
+  index: -1
+dandao/1_00009
+  rotate: false
+  xy: 1154, 290
+  size: 449, 382
+  orig: 616, 580
+  offset: 162, 93
+  index: -1
+dandao/1_00011
+  rotate: true
+  xy: 1621, 594
+  size: 462, 382
+  orig: 616, 580
+  offset: 149, 93
+  index: -1
+dandao/1_00013
+  rotate: false
+  xy: 1154, 674
+  size: 465, 382
+  orig: 616, 580
+  offset: 146, 93
+  index: -1
+dandao/1_00015
+  rotate: true
+  xy: 2, 8
+  size: 485, 382
+  orig: 616, 580
+  offset: 126, 93
+  index: -1
+dandao/1_00017
+  rotate: true
+  xy: 386, 6
+  size: 502, 382
+  orig: 616, 580
+  offset: 109, 93
+  index: -1
+dandao/1_00019
+  rotate: true
+  xy: 770, 2
+  size: 516, 382
+  orig: 616, 580
+  offset: 95, 93
+  index: -1
